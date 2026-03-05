@@ -1,0 +1,1451 @@
+# ═══════════════════════════════════════════════════════════
+#  COMPUTE - BARE METAL LEGACY
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B88315
+  display_name: "Compute - Bare Metal Standard - X5"
+  correction: "bm-standard1-36-count"
+  explication: "BM.Standard1.36 = shape Bare Metal X5. Le quota compte le nombre d'instances BM.Standard1."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["bm-standard1-36-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B88513
+  display_name: "Compute - Bare Metal Standard - X7"
+  correction: "bm-standard2-52-count"
+  explication: "BM.Standard2.52 = shape Bare Metal X7. Le quota compte le nombre d'instances BM.Standard2."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["bm-standard2-52-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B88515
+  display_name: "Compute - Bare Metal Dense I/O - X7"
+  correction: "dense-io2-core-count"
+  explication: "BM.DenseIO2.52 = shape Dense I/O X7. DenseIO2 est la génération X7."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["dense-io2-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B90398
+  display_name: "Compute - Bare Metal Standard - HPC - X7"
+  correction: "bm-standard2-52-count"
+  explication: "HPC X7 utilise le shape BM.Standard2.52 (même hardware, réseau RDMA en plus). Même quota que BM Standard X7."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["bm-standard2-52-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+
+   # ═══════════════════════════════════════════════════════════
+#  COMPUTE - HPC
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B96531
+  display_name: "OCI - Compute - HPC - E5"
+  correction: "standard-e5-core-count"
+  explication: "HPC E5 utilise le shape BM.Standard.E5.192 (Bare Metal AMD E5). Le quota est standard-e5-core-count, pas bigdata."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-e5-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute  
+
+      # ═══════════════════════════════════════════════════════════
+#  COMPUTE - GPU
+#  Règle OCI : chaque modèle de GPU a son propre quota
+#  Pattern : gpu-{model}-count (instances) ou gpu-{model}-core-count-reservable (GPUs)
+# ═══════════════════════════════════════════════════════════
+
+# ── GPU classiques (quota existant dans OCI) ──
+
+- part_number: B95907
+  display_name: "Compute - GPU - A100 - v2"
+  correction: "gpu-a100-v2-count"
+  explication: "GPU.A100 v2 = BM.GPU.A100-v2.8. Quota gpu-a100-v2-count compte les instances."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-a100-v2-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B95909
+  display_name: "Compute - GPU - A10"
+  correction: "gpu-a10-count"
+  explication: "GPU.A10 = VM/BM.GPU.A10. Quota gpu-a10-count."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-a10-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B98415
+  display_name: "Oracle Cloud Infrastructure - Compute - GPU - H100"
+  correction: "gpu-h100-count"
+  explication: "GPU.H100 = BM.GPU.H100.8. Quota gpu-h100-count."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-h100-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B109479
+  display_name: "Compute - GPU - L40S"
+  correction: "gpu-l40s-nc-count"
+  explication: "GPU.L40S non-clustered. Quota gpu-l40s-nc-count."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-l40s-nc-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B109485
+  display_name: "OCI - Compute - GPU - MI300X"
+  correction: "gpu-mi300x-count"
+  explication: "GPU.MI300X = BM.GPU.MI300X. Quota gpu-mi300x-count."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-mi300x-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B110978
+  display_name: "OCI - Compute - GPU - B200"
+  correction: "gpu-b200-reserved-count"
+  explication: "GPU.B200 = BM.GPU.B200. Quota gpu-b200-reserved-count (seul quota B200 disponible)."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-b200-reserved-count"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+# ── GPU récents (pas encore de quota dédié dans OCI) ──
+# Ces GPUs sont trop récents, OCI n'a pas encore de quota spécifique.
+# On utilise le quota GPU le plus proche ou un quota générique.
+
+- part_number: B109480
+  display_name: "OCI - Compute - GPU - H100T"
+  correction: "gpu-h100-count"
+  explication: "H100T est une variante du H100. Pas de quota spécifique gpu-h100t, utiliser gpu-h100-count."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-h100-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B110519
+  display_name: "OCI - Compute - GPU - H200"
+  correction: "REVIEW_REQUIRED"
+  explication: "GPU.H200 - pas de quota gpu-h200 dans votre tenancy. Soit non disponible dans eu-frankfurt-1, soit trop récent. Vérifier si le quota existe via: oci limits limit-definition list --service-name compute | grep h200"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["REVIEW_REQUIRED"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B110979
+  display_name: "OCI - Compute - GPU - GB200"
+  correction: "REVIEW_REQUIRED"
+  explication: "GB200 = NVIDIA Grace Blackwell. Très récent, pas de quota dédié. Vérifier: oci limits limit-definition list --service-name compute | grep gb200"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["REVIEW_REQUIRED"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B111758
+  display_name: "OCI- Compute - GPU - MI355X"
+  correction: "REVIEW_REQUIRED"
+  explication: "MI355X = AMD Instinct MI355X. Pas encore de quota. Vérifier: oci limits limit-definition list --service-name compute | grep mi355"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["REVIEW_REQUIRED"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B112140
+  display_name: "OCI - Compute - GPU - GB300"
+  correction: "REVIEW_REQUIRED"
+  explication: "GB300 = prochaine gen NVIDIA. Pas encore de quota."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["REVIEW_REQUIRED"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B112237
+  display_name: "Oracle Cloud Infrastructure - Compute - GPU - B300"
+  correction: "REVIEW_REQUIRED"
+  explication: "B300 = pas encore de quota."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["REVIEW_REQUIRED"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+# ── GPU Legacy (X7, V2, E3, E4) ──
+
+- part_number: B88517
+  display_name: "Compute - Bare Metal GPU Standard - X7"
+  correction: "gpu-b4-count"
+  explication: "BM.GPU2.2 (X7, NVIDIA P100). Les quotas legacy GPU P100 n'existent plus. gpu-b4-count est le fallback le plus proche, mais REVIEW recommandé."
+  status: "REVIEW_REQUIRED"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-b4-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B88518
+  display_name: "Compute - Virtual Machine GPU Standard - X7"
+  correction: "gpu-b4-count"
+  explication: "VM.GPU2.1 (X7, NVIDIA P100). Même situation que BM GPU X7."
+  status: "REVIEW_REQUIRED"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-b4-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B89734
+  display_name: "Compute - GPU Standard - V2"
+  correction: "gpu-b4-count"
+  explication: "GPU V2 = BM.GPU3.8 (NVIDIA V100). Legacy."
+  status: "REVIEW_REQUIRED"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-b4-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B92740
+  display_name: "Compute - GPU - E3"
+  correction: "gpu-a10-count"
+  explication: "GPU E3 = BM.GPU.GM4.8 ou VM.GPU.A10 (AMD EPYC + GPU). Le quota le plus probable est gpu-a10-count. REVIEW recommandé."
+  status: "REVIEW_REQUIRED"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-a10-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B93544
+  display_name: "OCI - Compute - GPU - E4"
+  correction: "gpu-a10-count"
+  explication: "GPU E4 = AMD EPYC + GPU. Similaire à E3."
+  status: "REVIEW_REQUIRED"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-a10-count"]
+      unit: instance
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute 
+
+      # ═══════════════════════════════════════════════════════════
+#  NVIDIA AI ENTERPRISE — CE SONT DES LICENCES, PAS DU COMPUTE
+#  
+#  Ces SKUs facturent la licence NVIDIA AI Enterprise par GPU.
+#  Le quota à contrôler est celui du GPU sous-jacent, pas du compute.
+#  Mais comme c'est une licence logicielle, il n'y a pas de quota OCI dédié.
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B111824
+  display_name: "OCI - NVIDIA AI Enterprise - H100"
+  correction: "gpu-h100-count"
+  explication: "Licence NVIDIA AI Enterprise pour GPU H100. Le quota qui contrôle l'usage est celui du GPU H100 lui-même."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-h100-count"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B111825
+  display_name: "OCI - NVIDIA AI Enterprise - L40S"
+  correction: "gpu-l40s-nc-count"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-l40s-nc-count"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B111826
+  display_name: "OCI - NVIDIA AI Enterprise - A10"
+  correction: "gpu-a10-count"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-a10-count"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B111827
+  display_name: "OCI - NVIDIA AI Enterprise - A100 80"
+  correction: "gpu-a100-v2-count"
+  explication: "A100 80GB = GPU.A100-v2"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-a100-v2-count"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B111831
+  display_name: "OCI - NVIDIA AI Enterprise - A100 40"
+  correction: "gpu-a100-v2-count"
+  explication: "A100 40GB = GPU.A100 (première version), mais quota partagé avec A100-v2"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-a100-v2-count"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B111828
+  display_name: "OCI - NVIDIA AI Enterprise - GB200"
+  correction: "REVIEW_REQUIRED"
+  explication: "GB200 pas encore de quota dédié."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["REVIEW_REQUIRED"]
+
+- part_number: B111829
+  display_name: "OCI - NVIDIA AI Enterprise - B200"
+  correction: "gpu-b200-reserved-count"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["gpu-b200-reserved-count"]
+      unit: gpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B111830
+  display_name: "OCI - NVIDIA AI Enterprise - H200"
+  correction: "REVIEW_REQUIRED"
+  explication: "H200 pas de quota dans votre tenancy."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["REVIEW_REQUIRED"]
+
+# ═══════════════════════════════════════════════════════════
+#  COMPUTE - VM LEGACY
+#  Les shapes legacy utilisent des quotas "standard-{gen}-core-count"
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B88317
+  display_name: "Compute - Virtual Machine Standard - X5"
+  correction: "standard-b1-core-count"
+  explication: "VM.Standard1 (X5) → quota standard-b1-core-count. Standard1 est la famille X5."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-b1-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B88514
+  display_name: "Compute - Virtual Machine Standard - X7"
+  correction: "standard-b1-core-count"
+  explication: "VM.Standard2 (X7) → quota standard-b1-core-count ou standard2-core-count si disponible. Standard2 est la famille X7."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-b1-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B88516
+  display_name: "Compute - Virtual Machine Dense I/O - X7"
+  correction: "dense-io2-core-count"
+  explication: "VM.DenseIO2 (X7) → quota dense-io2-core-count."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["dense-io2-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B91120
+  display_name: "Compute - Virtual Machine Standard - B1"
+  correction: "standard-b1-core-count"
+  explication: "VM.Standard.B1 → quota standard-b1-core-count."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-b1-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+
+# ═══════════════════════════════════════════════════════════
+#  COMPUTE - VM MODERN (E3+, X9+, A2+)
+#  Règle OCI : standard-{gen}-core-count pour OCPU
+#              standard-{gen}-memory-count pour Memory
+# ═══════════════════════════════════════════════════════════
+
+# ── Standard OCPU ──
+
+- part_number: B94176
+  display_name: "Compute - Standard - X9 - OCPU"
+  correction: "REVIEW_REQUIRED"
+  explication: "X9 n'a pas de quota spécifique 'x9' dans OCI. Les shapes VM.Standard3 correspondent à X9. Vérifier: oci limits limit-definition list --service-name compute | grep standard3"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["REVIEW_REQUIRED"]
+      unit: ocpu
+
+- part_number: B97384
+  display_name: "Compute - Standard - E5 - OCPU"
+  correction: "standard-e5-core-count"
+  explication: "VM.Standard.E5.Flex → quota standard-e5-core-count. CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-e5-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+# ── Standard Memory ──
+
+- part_number: B92307
+  display_name: "Compute - Standard - E3 - Memory"
+  correction: "standard-e3-memory-count"
+  explication: "VM.Standard.E3.Flex memory → standard-e3-memory-count. CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-e3-memory-count"]
+      unit: gb
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B93114
+  display_name: "Compute - Standard - E4 - Memory"
+  correction: "standard-e4-memory-count"
+  explication: "CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-e4-memory-count"]
+      unit: gb
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B94177
+  display_name: "Compute - Standard - X9 - Memory"
+  correction: "REVIEW_REQUIRED"
+  explication: "Même problème que X9 OCPU - pas de quota 'x9' explicite."
+
+- part_number: B97385
+  display_name: "Compute - Standard - E5 - Memory"
+  correction: "standard-e5-memory-count"
+  explication: "CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-e5-memory-count"]
+      unit: gb
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B111130
+  display_name: "OCI - Compute - Standard - E6 - Memory"
+  correction: "standard-e6-memory-count"
+  explication: "CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-e6-memory-count"]
+      unit: gb
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B109530
+  display_name: "Compute - Standard - A2 Memory"
+  correction: "standard-a2-memory-count"
+  explication: "CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-a2-memory-count"]
+      unit: gb
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B112146
+  display_name: "OCI - Compute - Standard - A4 - Memory"
+  correction: "standard-a4-memory-count"
+  explication: "CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["standard-a4-memory-count"]
+      unit: gb
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+# ── Dense I/O ──
+
+- part_number: B93122
+  display_name: "Compute - Dense I/O - E4 - Memory"
+  correction: "dense-io-e4-memory-count"
+  explication: "CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["dense-io-e4-memory-count"]
+      unit: gb
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B93123
+  display_name: "Compute - Dense I/O - E4 - NVMe"
+  correction: "dense-io-e4-core-count"
+  explication: "NVMe est lié au nombre de cores (chaque core = X GB NVMe). CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["dense-io-e4-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B98203
+  display_name: "OCI - Compute - Dense I/O - E5 Memory"
+  correction: "dense-io-e5-memory-count"
+  explication: "CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["dense-io-e5-memory-count"]
+      unit: gb
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B98204
+  display_name: "OCI - Compute - Dense I/O - E5 NVMe"
+  correction: "dense-io-e5-core-count"
+  explication: "CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["dense-io-e5-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+# ── Optimized ──
+
+- part_number: B93311
+  display_name: "Compute - Optimized - X9 - OCPU"
+  correction: "optimized3-core-count"
+  explication: "Optimized3 = X9. CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["optimized3-core-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B93312
+  display_name: "Compute - Optimized - X9 - Memory"
+  correction: "optimized3-memory-count"
+  explication: "CORRECT."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["optimized3-memory-count"]
+      unit: gb
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+# ═══════════════════════════════════════════════════════════
+#  SERVICES SPÉCIAUX — PAS DE QUOTA COMPUTE DIRECT
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B88318
+  display_name: "Compute - Windows OS"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "C'est une licence Windows. Le quota est celui du shape compute sous-jacent, pas un quota séparé. Le contrôle se fait via le quota du shape utilisé (standard-e5-core-count, etc.)."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["NO_DEDICATED_QUOTA"]
+      note: "Licence logicielle - contrôlée par le quota du shape compute associé"
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B95518
+  display_name: "Secure Desktop"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "OCI Secure Desktops n'a pas de quota dédié dans le service compute. Le quota est sur les instances sous-jacentes. Vérifier si un service 'secure-desktops' existe: oci limits list-services"
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["NO_DEDICATED_QUOTA"]
+      note: "Vérifier service secure-desktops"
+    iam:
+      resource_types: ["instance", "instance-family", "desktop-pool"]
+      service: compute
+
+- part_number: B108004
+  display_name: "OCI Managed Service for Mac - M2 Pro"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "OCI Mac est un service géré. Vérifier: oci limits list-services | grep mac. Si le service existe, utiliser son quota."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["NO_DEDICATED_QUOTA"]
+      note: "Vérifier si service 'mac' existe dans OCI Limits"
+
+- part_number: B111230
+  display_name: "OCI - Managed Service for Mac - M3 Ultra 256GB"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "Idem M2 Pro."
+
+- part_number: B111242
+  display_name: "OCI - Managed Service for Mac - M4 Pro 4TB"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "Idem."
+
+# ═══════════════════════════════════════════════════════════
+#  COMPUTE CLOUD@CUSTOMER
+#  
+#  ATTENTION : Cloud@Customer est un environnement ON-PREMISE géré par Oracle.
+#  Les quotas sont gérés DIFFÉREMMENT du cloud public.
+#  Ces SKUs ne devraient probablement PAS être mappés aux quotas
+#  du cloud public, car ils tournent sur l'infra du client.
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B96479
+  display_name: "Oracle Compute Cloud@Customer - Compute - Standard - E5"
+  correction: "CLOUD_AT_CUSTOMER"
+  explication: "Cloud@Customer. Les quotas du cloud public ne s'appliquent pas. Si vous revendez C@C, les restrictions doivent être gérées via l'API C@C, pas via les quotas publics."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["CLOUD_AT_CUSTOMER_NOT_APPLICABLE"]
+      note: "Cloud@Customer - quotas gérés séparément"
+
+# Idem pour tous les B96480-B96485, B111452-B111460, B111463
+- part_number: B96480
+  display_name: "Oracle Compute Cloud@Customer - Compute - Standard - E5 - Memory"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B96483
+  display_name: "Oracle Compute Cloud@Customer - File Storage"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B96484
+  display_name: "Oracle Compute Cloud@Customer - Object Storage - Storage"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B96485
+  display_name: "Oracle Compute Cloud@Customer - Load Balancer"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B111452
+  display_name: "Oracle Compute Cloud@Customer - Compute - E6 - Memory - Resource Commit"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B111453
+  display_name: "Oracle Compute Cloud@Customer - Compute - E6 - Memory"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B111454
+  display_name: "Oracle Compute Cloud@Customer - Compute - GPU.L40S - Resource Commit"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B111455
+  display_name: "Oracle Compute Cloud@Customer - Compute - GPU.L40S"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B111456
+  display_name: "Oracle Compute Cloud@Customer - Balanced Storage - Resource Commit"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B111458
+  display_name: "Oracle Compute Cloud@Customer - File Storage"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B111459
+  display_name: "Oracle Compute Cloud@Customer - Object Storage"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B111460
+  display_name: "Oracle Compute Cloud@Customer - Performance Storage - Resource Commit"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B111463
+  display_name: "Oracle Compute Cloud@Customer Infrastructure - GPU Compute..."
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B110965
+  display_name: "Oracle Compute Cloud@Customer - Compute - GPU.L40S"
+  correction: "CLOUD_AT_CUSTOMER"
+
+# ═══════════════════════════════════════════════════════════
+#  DATABASE - AUTONOMOUS
+#  
+#  Règles OCI :
+#    Autonomous Data Warehouse (ADW/Lakehouse)  → adw-ecpu-count
+#    Autonomous Transaction Processing (ATP)     → atp-ecpu-count (PAS adw)
+#    Autonomous JSON (AJD)                       → ajd-ecpu-count
+#    APEX                                        → apex-ecpu-count
+#    Dedicated → ajouter -dedicated- (adw-dedicated-ecpu-count)
+#    ExaCC → ajouter -exacc- (adw-exacc-ecpu-count)
+# ═══════════════════════════════════════════════════════════
+
+# ── Lakehouse (= ADW) → adw-ecpu-count ── CORRECT
+- part_number: B95701
+  display_name: "Oracle Autonomous AI Lakehouse - ECPU"
+  correction: "adw-ecpu-count"
+  explication: "Lakehouse = ADW (Autonomous Data Warehouse). CORRECT."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["adw-ecpu-count"]
+      unit: ecpu
+    iam:
+      resource_types: ["autonomous-database-family"]
+      service: database
+
+# ── Transaction Processing → atp-ecpu-count (PAS adw) ──
+- part_number: B95702
+  display_name: "Oracle Autonomous AI Transaction Processing - ECPU"
+  correction: "atp-ecpu-count"
+  explication: "Transaction Processing = ATP, PAS ADW. Le script mettait adw-ecpu-count → FAUX."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["atp-ecpu-count"]
+      unit: ecpu
+    iam:
+      resource_types: ["autonomous-database-family"]
+      service: database
+
+- part_number: B95703
+  display_name: "Oracle Autonomous AI Lakehouse - ECPU - BYOL"
+  correction: "adw-ecpu-count"
+  explication: "BYOL = même service, licence différente. Même quota."
+
+- part_number: B95704
+  display_name: "Oracle Autonomous AI Transaction Processing - ECPU - BYOL"
+  correction: "atp-ecpu-count"
+  explication: "ATP BYOL → atp-ecpu-count."
+
+# ── JSON Database → ajd-ecpu-count ──
+- part_number: B99708
+  display_name: "Oracle Autonomous AI JSON Database - ECPU"
+  correction: "ajd-ecpu-count"
+  explication: "JSON Database = AJD. Le script mettait adw-ecpu-count → FAUX."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["ajd-ecpu-count"]
+      unit: ecpu
+    iam:
+      resource_types: ["autonomous-database-family"]
+      service: database
+
+# ── Dedicated Lakehouse → adw-dedicated-ecpu-count ── CORRECT
+- part_number: B95712
+  display_name: "Oracle Autonomous AI Lakehouse - Dedicated - ECPU"
+  correction: "adw-dedicated-ecpu-count"
+  explication: "CORRECT."
+
+- part_number: B95714
+  display_name: "Oracle Autonomous AI Lakehouse - Dedicated - ECPU - BYOL"
+  correction: "adw-dedicated-ecpu-count"
+  explication: "CORRECT."
+
+# ── Dedicated Transaction Processing → atp-dedicated-ecpu-count ──
+- part_number: B95713
+  display_name: "Oracle Autonomous AI Transaction Processing - Dedicated - ECPU"
+  correction: "atp-dedicated-ecpu-count"
+  explication: "ATP Dedicated → atp-dedicated-ecpu-count, PAS adw-dedicated."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["atp-dedicated-ecpu-count"]
+      unit: ecpu
+    iam:
+      resource_types: ["autonomous-database-family"]
+      service: database
+
+- part_number: B95715
+  display_name: "Oracle Autonomous AI Transaction Processing - Dedicated - ECPU - BYOL"
+  correction: "atp-dedicated-ecpu-count"
+
+# ── Globally Distributed ──
+- part_number: B99593
+  display_name: "Oracle Globally Distributed Autonomous AI Transaction Processing - Dedicated"
+  correction: "atp-dedicated-ecpu-count"
+  explication: "Globally Distributed ATP → atp-dedicated-ecpu-count."
+
+- part_number: B99594
+  display_name: "Oracle Globally Distributed Autonomous AI Transaction Processing - Dedicated - BYOL"
+  correction: "atp-dedicated-ecpu-count"
+
+- part_number: B99595
+  display_name: "Oracle Globally Distributed Autonomous AI Lakehouse - Dedicated"
+  correction: "adw-dedicated-ecpu-count"
+  explication: "Globally Distributed ADW → adw-dedicated-ecpu-count. CORRECT."
+
+- part_number: B99596
+  display_name: "Oracle Globally Distributed Autonomous AI Lakehouse - Dedicated - BYOL"
+  correction: "adw-dedicated-ecpu-count"
+
+# ── ExaCC Autonomous ──
+- part_number: B95708
+  display_name: "Oracle Autonomous AI Lakehouse - Exadata Cloud@Customer - ECPU"
+  correction: "adw-exacc-ecpu-count"
+  explication: "ADW on ExaCC → adw-exacc-ecpu-count."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["adw-exacc-ecpu-count"]
+      unit: ecpu
+    iam:
+      resource_types: ["autonomous-database-family"]
+      service: database
+
+- part_number: B95709
+  display_name: "Oracle Autonomous AI Transaction Processing - Exadata Cloud@Customer - ECPU"
+  correction: "atp-exacc-ecpu-count"
+  explication: "ATP on ExaCC → atp-exacc-ecpu-count."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["atp-exacc-ecpu-count"]
+      unit: ecpu
+
+- part_number: B95710
+  display_name: "Oracle Autonomous AI Lakehouse - Exadata Cloud@Customer - ECPU - BYOL"
+  correction: "adw-exacc-ecpu-count"
+
+- part_number: B95711
+  display_name: "Oracle Autonomous AI Transaction Processing - Exadata Cloud@Customer - ECPU - BYOL"
+  correction: "atp-exacc-ecpu-count"
+
+# ── Developer ── CORRECT
+- part_number: B110316
+  display_name: "Oracle Autonomous AI Database - Developer"
+  correction: "adb-developer-count"
+  explication: "CORRECT."
+
+# ═══════════════════════════════════════════════════════════
+#  DATABASE - BASE DATABASE SERVICE
+#  
+#  Règle OCI : Base DB Service utilise des quotas vm-standard-{shape}-ocpu-count
+#  PAS des quotas exadata ni adw.
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B90569
+  display_name: "Oracle Base Database Service - Standard"
+  correction: "vm-standard-e5-ocpu-count"
+  explication: "Base DB Standard utilise VM.Standard shapes. Le quota contrôle le nombre d'OCPUs pour les DB Systems sur VM."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["vm-standard-e5-ocpu-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["db-system", "db-system-family", "db-home", "db-node"]
+      service: database
+
+- part_number: B90570
+  display_name: "Oracle Base Database Service - Enterprise"
+  correction: "vm-standard-e5-ocpu-count"
+  explication: "Même shape que Standard, édition logicielle différente."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["vm-standard-e5-ocpu-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["db-system", "db-system-family", "db-home", "db-node"]
+      service: database
+
+- part_number: B90571
+  display_name: "Oracle Base Database Service - High Performance"
+  correction: "vm-standard-e5-ocpu-count"
+
+- part_number: B90572
+  display_name: "Oracle Base Database Service - Extreme Performance"
+  correction: "vm-standard-e5-ocpu-count"
+
+- part_number: B90573
+  display_name: "Oracle Base Database Service - BYOL"
+  correction: "vm-standard-e5-ocpu-count"
+
+# ── Base DB on Arm ──
+- part_number: B97197
+  display_name: "Oracle Base Database Service on Arm - Enterprise"
+  correction: "vm-standard-a1-ocpu-count"
+  explication: "Base DB on Arm utilise VM.Standard.A1.Flex."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["vm-standard-a1-ocpu-count"]
+      unit: ocpu
+    iam:
+      resource_types: ["db-system", "db-system-family"]
+      service: database
+
+- part_number: B97198
+  display_name: "Oracle Base Database Service on Arm - High Performance"
+  correction: "vm-standard-a1-ocpu-count"
+
+- part_number: B97199
+  display_name: "Oracle Base Database Service on Arm - Extreme Performance"
+  correction: "vm-standard-a1-ocpu-count"
+
+- part_number: B97200
+  display_name: "Oracle Base Database Service on Arm - BYOL"
+  correction: "vm-standard-a1-ocpu-count"
+
+# ── Base DB on A1 Developer ──
+- part_number: B109635
+  display_name: "Oracle Base Database Service on Ampere A1 - Developer"
+  correction: "vm-standard-a1-ocpu-count"
+  explication: "CORRECT (le script avait trouvé le bon)."
+
+# ── Base DB ECPU (nouveau modèle) ──
+- part_number: B111586
+  display_name: "Oracle Base Database Service - Enterprise - ECPU"
+  correction: "vm-standard-x86-ecpu-count"
+  explication: "Base DB ECPU utilise le quota vm-standard-x86-ecpu-count."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["vm-standard-x86-ecpu-count"]
+      unit: ecpu
+    iam:
+      resource_types: ["db-system", "db-system-family"]
+      service: database
+
+- part_number: B111587
+  display_name: "Oracle Base Database Service - High Performance - ECPU"
+  correction: "vm-standard-x86-ecpu-count"
+
+- part_number: B111588
+  display_name: "Oracle Base Database Service - BYOL - ECPU"
+  correction: "vm-standard-x86-ecpu-count"
+
+# ── Base DB Storage ──
+- part_number: B111584
+  display_name: "Oracle Base Database Service - Database Storage"
+  correction: "vm-block-storage-gb"
+  explication: "Le stockage Base DB est du block storage. Quota vm-block-storage-gb."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["vm-block-storage-gb"]
+      unit: gb
+    iam:
+      resource_types: ["db-system", "db-system-family"]
+      service: database
+
+# ═══════════════════════════════════════════════════════════
+#  DATABASE - EXADATA
+#  Les quotas Exadata suivent le pattern :
+#    exadata-{shape}-count pour les racks fixes
+#    exadata-database-server-{gen}-count pour les DB servers flex
+#    exadata-storage-server-{gen}-count pour les storage servers flex
+# ═══════════════════════════════════════════════════════════
+
+# ── Exadata Racks fixes (X7, X8) ── CORRECT
+- part_number: B89999
+  display_name: "Quarter Rack - X7"
+  correction: "exadata-quarter2-92-x7-count"
+  explication: "CORRECT."
+
+- part_number: B90000
+  display_name: "Half Rack - X7"
+  correction: "exadata-half2-184-x7-count"
+  explication: "CORRECT."
+
+- part_number: B90001
+  display_name: "Full Rack - X7"
+  correction: "exadata-full2-368-x7-count"
+  explication: "CORRECT."
+
+- part_number: B91535
+  display_name: "Quarter Rack - X8"
+  correction: "exadata-quarter3-100-x8-count"
+  explication: "CORRECT."
+
+- part_number: B91536
+  display_name: "Half Rack - X8"
+  correction: "exadata-half3-200-x8-count"
+  explication: "CORRECT."
+
+- part_number: B91537
+  display_name: "Full Rack - X8"
+  correction: "exadata-full3-400-x8-count"
+  explication: "CORRECT."
+
+# ── Exadata Flex (X8M, X9M, X11M) ──
+- part_number: B90777
+  display_name: "Exadata Database Cloud Service - Base System"
+  correction: "exadata-base-48-count"
+  explication: "Base System = Exadata.Base.48. PROBABLEMENT CORRECT."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["exadata-base-48-count"]
+      unit: instance
+    iam:
+      resource_types: ["exadata-infrastructure", "cloud-exadata-infrastructure", "cloud-vm-cluster"]
+      service: database
+
+- part_number: B92380
+  display_name: "Exadata Database Cloud Service - Quarter Rack - X8M"
+  correction: "exadata-database-server-x8m-count"
+  explication: "CORRECT."
+
+- part_number: B92381
+  display_name: "Exadata Database Cloud Service - Database Server - X8M"
+  correction: "exadata-database-server-x8m-count"
+  explication: "CORRECT."
+
+- part_number: B92382
+  display_name: "Exadata Database Cloud Service - Storage Server - X8M"
+  correction: "exadata-storage-server-x8m-count"
+  explication: "FAUX dans le script (avait database-server). C'est un STORAGE server."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["exadata-storage-server-x8m-count"]
+      unit: instance
+
+- part_number: B93380
+  display_name: "Exadata Cloud Infrastructure - Quarter Rack - X9M"
+  correction: "exadata-database-server-x9m-count"
+  explication: "CORRECT."
+
+- part_number: B93381
+  display_name: "Exadata Cloud Infrastructure - Database Server - X9M"
+  correction: "exadata-database-server-x9m-count"
+  explication: "CORRECT."
+
+- part_number: B93382
+  display_name: "Exadata Cloud Infrastructure - Storage Server - X9M"
+  correction: "exadata-storage-server-x9m-count"
+  explication: "CORRECT."
+
+- part_number: B110627
+  display_name: "Exadata Cloud Infrastructure - Database Server - X11M"
+  correction: "exadata-database-server-x11m-count"
+  explication: "CORRECT."
+
+- part_number: B110629
+  display_name: "Exadata Cloud Infrastructure - Storage Server - X11M"
+  correction: "exadata-storage-server-x11m-hc-count"
+  explication: "CORRECT."
+
+# ── ExaCC ──
+- part_number: B89980
+  display_name: "Oracle Database Exadata Cloud at Customer - Database OCPU"
+  correction: "CLOUD_AT_CUSTOMER"
+  explication: "ExaCC = Cloud@Customer. Quotas gérés localement."
+
+- part_number: B89981
+  display_name: "Oracle Database Exadata Cloud at Customer - Database OCPU - BYOL"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B91363
+  display_name: "Gen 2 Exadata Cloud at Customer - Database OCPU"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B91364
+  display_name: "Gen 2 Exadata Cloud at Customer - Database OCPU - BYOL"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B110662
+  display_name: "Oracle Exadata Cloud@Customer Database ECPU"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B110663
+  display_name: "Oracle Exadata Cloud@Customer Database ECPU - BYOL"
+  correction: "CLOUD_AT_CUSTOMER"
+
+# ── Exadata Exascale ──
+- part_number: B109356
+  display_name: "Oracle Exadata Exascale Database ECPU"
+  correction: "exadbxs-total-cpu-base-count"
+  explication: "Exascale utilise exadbxs-total-cpu-base-count."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["exadbxs-total-cpu-base-count"]
+      unit: ecpu
+    iam:
+      resource_types: ["exadata-infrastructure", "cloud-vm-cluster"]
+      service: database
+
+- part_number: B109357
+  display_name: "Oracle Exadata Exascale Database ECPU - BYOL"
+  correction: "exadbxs-total-cpu-base-count"
+
+- part_number: B110632
+  display_name: "Exadata Database ECPU - Dedicated Infrastructure - BYOL"
+  correction: "exadbxs-total-cpu-base-count"
+  explication: "Dedicated Infrastructure ECPU → Exascale."
+
+- part_number: B110989
+  display_name: "Oracle Globally Distributed Exadata Exascale Database ECPU"
+  correction: "exadbxs-total-cpu-base-count"
+
+- part_number: B110990
+  display_name: "Oracle Globally Distributed Exadata Exascale Database ECPU - BYOL"
+  correction: "exadbxs-total-cpu-base-count"
+
+- part_number: B88592
+  display_name: "Exadata Database OCPU - Dedicated Infrastructure"
+  correction: "exadbxs-total-cpu-base-count"
+  explication: "Legacy OCPU Dedicated → exadbxs."
+
+- part_number: B88847
+  display_name: "Exadata Database OCPU - Dedicated Infrastructure - BYOL"
+  correction: "exadbxs-total-cpu-base-count"
+
+- part_number: B107951
+  display_name: "Oracle Exadata Exascale VM Filesystem Storage"
+  correction: "exadbxs-total-storage-gb"
+  explication: "Exascale storage → vérifier si exadbxs-total-storage-gb existe. Sinon REVIEW."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["exadbxs-total-storage-gb"]
+      unit: gb
+
+- part_number: B109355
+  display_name: "Oracle Exadata Exascale RDMA Compute Infrastructure"
+  correction: "exadbxs-vm-instance-base-count"
+  explication: "RDMA Compute = les VM instances sur Exascale."
+  oci_mapping:
+    quota:
+      service_name: database
+      quota_names: ["exadbxs-vm-instance-base-count"]
+      unit: instance
+
+- part_number: B109375
+  display_name: "Oracle Exadata Exascale Additional Flash Cache"
+  correction: "REVIEW_REQUIRED"
+  explication: "Flash Cache additionnel - pas de quota spécifique évident."
+  # ═══════════════════════════════════════════════════════════
+#  DATABASE SERVICES DIVERS
+# ═══════════════════════════════════════════════════════════
+
+# ── Microsoft SQL (sur marketplace compute, pas un service DB OCI) ──
+- part_number: B91372
+  display_name: "Database - Marketplace Compute Image - Microsoft SQL Enterprise"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "C'est une image marketplace (licence MS SQL) sur du compute OCI. Le quota est celui du shape compute, pas database."
+  oci_mapping:
+    quota:
+      service_name: compute
+      quota_names: ["NO_DEDICATED_QUOTA"]
+      note: "Image marketplace - quota = shape compute sous-jacent"
+    iam:
+      resource_types: ["instance", "instance-family"]
+      service: compute
+
+- part_number: B91373
+  display_name: "Database - Marketplace Compute Image - Microsoft SQL Standard"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "Idem."
+
+# ── Database Management (service de monitoring, pas d'infra) ──
+- part_number: B93082
+  display_name: "Database Management - External DB BYOL"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "Database Management est un service de monitoring/gestion. Il n'a pas de quota compute/db propre. Vérifier: oci limits list-services | grep database-management"
+  oci_mapping:
+    quota:
+      service_name: database-management
+      quota_names: ["NO_DEDICATED_QUOTA"]
+      note: "Service de monitoring - vérifier si database-management a des quotas"
+
+- part_number: B93083
+  display_name: "Database Management - External DB"
+  correction: "NO_DEDICATED_QUOTA"
+
+- part_number: B93426
+  display_name: "Database Management - Cloud Databases"
+  correction: "NO_DEDICATED_QUOTA"
+
+- part_number: B96200
+  display_name: "OCI Database Management for Oracle Cloud Databases"
+  correction: "NO_DEDICATED_QUOTA"
+
+# ── Autonomous Recovery Service (backup) ──
+- part_number: B95240
+  display_name: "Oracle Database Autonomous Recovery Service"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "Recovery Service = service de backup. Facturé au GB stocké. Vérifier: oci limits list-services | grep recovery"
+  oci_mapping:
+    quota:
+      service_name: recovery
+      quota_names: ["NO_DEDICATED_QUOTA"]
+      note: "Service backup - vérifier service 'recovery'"
+
+- part_number: B95241
+  display_name: "Oracle Database Zero Data Loss Autonomous Recovery Service"
+  correction: "NO_DEDICATED_QUOTA"
+
+- part_number: B110314
+  display_name: "Oracle Database Autonomous Recovery Service - Cloud Protect"
+  correction: "NO_DEDICATED_QUOTA"
+
+- part_number: B110315
+  display_name: "Oracle Database Zero Data Loss Autonomous Recovery Service - Cloud Protect"
+  correction: "NO_DEDICATED_QUOTA"
+
+- part_number: B111352
+  display_name: "Oracle Database Backup to Amazon S3"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "Cross-cloud backup. Pas de quota OCI applicable."
+
+ # ═══════════════════════════════════════════════════════════
+#  MYSQL
+#  Règle : MySQL ECPU → mysql-ecpu-count (si disponible)
+#          MySQL HeatWave → mysql-heatwave-{size}-count
+#          MySQL instances → mysql-{shape}-count
+#          Les SKUs réseau (egress, ingress) n'ont PAS de quota MySQL
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B108030
+  display_name: "MySQL Database - ECPU"
+  correction: "mysql-ecpu-count"
+  explication: "Vérifier si mysql-ecpu-count existe. Sinon utiliser mysql-ocpu-count."
+  oci_mapping:
+    quota:
+      service_name: mysql
+      quota_names: ["mysql-ecpu-count"]
+      unit: ecpu
+    iam:
+      resource_types: ["mysql-db-system", "mysql-family"]
+      service: mysql
+
+- part_number: B96626
+  display_name: "OCI - HeatWave"
+  correction: "mysql-heatwave-32gb-count"
+  explication: "HeatWave nodes. CORRECT."
+  oci_mapping:
+    quota:
+      service_name: mysql
+      quota_names: ["mysql-heatwave-32gb-count"]
+      unit: node
+
+- part_number: B96157
+  display_name: "MySQL HeatWave - AWS"
+  correction: "CLOUD_AT_CUSTOMER"
+  explication: "MySQL HeatWave sur AWS. Les quotas OCI ne s'appliquent pas."
+
+- part_number: B110625
+  display_name: "OCI - MySQL Database - Database Management for MySQL HeatWave"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "Service de management, pas d'infra directe."
+
+# ── MySQL AWS (cross-cloud) → pas de quota OCI ──
+- part_number: B96158
+  display_name: "MySQL Database - AWS - ECPU"
+  correction: "CLOUD_AT_CUSTOMER"
+  explication: "MySQL sur AWS. Pas de quota OCI."
+
+- part_number: B109187
+  display_name: "MySQL Database - AWS - Ingress private endpoint"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B109188
+  display_name: "MySQL Database - AWS - Egress private endpoint"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B109458
+  display_name: "MySQL Database - AWS - Private inbound and outbound network traffic"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B96159
+  display_name: "MySQL Database - AWS - Outbound Data Transfer - Inter AWS Region"
+  correction: "CLOUD_AT_CUSTOMER"
+
+- part_number: B96160
+  display_name: "MySQL Database - AWS - Outbound Data Transfer - To Internet"
+  correction: "CLOUD_AT_CUSTOMER"
+
+# ── MySQL réseau OCI ──
+- part_number: B109169
+  display_name: "MySQL Database - Outbound Data Transfer - Inter OCI Region"
+  correction: "NO_DEDICATED_QUOTA"
+  explication: "Data transfer - facturé au GB, pas de quota dédié."
+
+# ═══════════════════════════════════════════════════════════
+#  IDENTITY ── CORRECT (1 seul quota disponible)
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B90555
+  display_name: "Oracle Identity Cloud Service - Enterprise User"
+  correction: "external-user-domains-count"
+  explication: "CORRECT. C'est le seul quota du service identity."
+
+- part_number: B90556
+  display_name: "Oracle Identity Cloud Service - Consumer User"
+  correction: "external-user-domains-count"
+  explication: "CORRECT."
+
+- part_number: B90557
+  display_name: "Oracle Identity Cloud Service - Enterprise User - BYOL"
+  correction: "external-user-domains-count"
+
+- part_number: B90558
+  display_name: "Oracle Identity Cloud Service - Consumer User - BYOL"
+  correction: "external-user-domains-count"
+
+- part_number: B93494
+  display_name: "Identity and Access Management - Oracle Apps Premium"
+  correction: "external-user-domains-count"
+
+- part_number: B93495
+  display_name: "Identity and Access Management - Premium"
+  correction: "external-user-domains-count"
+
+- part_number: B93498
+  display_name: "Identity and Access Management - Replication"
+  correction: "external-user-domains-count"
+
+# ═══════════════════════════════════════════════════════════
+#  AI VISION ── CORRECT
+# ══════════════════════════════════════════════════════════
+
+- part_number: B111539
+  display_name: "OCI - Vision - Stream Video Analysis"
+  correction: "ai-video-maximum-in-progress-jobs-count"
+  explication: "CORRECT."
+
+# ═══════════════════════════════════════════════════════════
+#  DATA INTEGRATION ── CORRECT
+# ═══════════════════════════════════════════════════════════
+
+- part_number: B88299
+  display_name: "Oracle Data Integrator Cloud Service"
+  correction: "dis-workspace-count"
+  explication: "CORRECT."
+
+- part_number: B88406
+  display_name: "Oracle Data Integrator Cloud Service - BYOL"
+  correction: "dis-workspace-count"
+  explication: "CORRECT."

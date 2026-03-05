@@ -1,0 +1,28 @@
+[Unit]
+Description=OCI Reseller Middleware Worker
+After=network.target mysql.service mariadb.service
+Wants=mysql.service
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/home/alaegh/middleware_python
+ExecStart=/home/alaegh/middleware_python/venv/bin/python /home/alaegh/middleware_python/daemon.py worker
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=oci-middleware
+
+# Environment
+Environment=OCI_DRY_RUN=1
+EnvironmentFile=-/home/alaegh/middleware_python/.env
+
+# Security hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/home/alaegh/middleware_python/logs
+
+[Install]
+WantedBy=multi-user.target

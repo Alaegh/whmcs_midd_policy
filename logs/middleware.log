@@ -1,0 +1,43 @@
+2026-03-03 11:29:20 [INFO] middleware.daemon: Dispatch: command=provision, service_id=42, job_id=provision-42-392c4f906e2d
+2026-03-03 11:33:18 [INFO] middleware.daemon: Dispatch: command=provision, service_id=99, job_id=provision-99-09609f39b719
+2026-03-03 11:40:32 [INFO] middleware.daemon: Worker started: id=Marketplace-1c0cc8c3, poll_interval=5s
+2026-03-03 11:40:32 [INFO] middleware.daemon: Processing job test-dryrun-001 (db_id=3, service=9999, attempt=1)
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Executing step VALIDATE_LOCK
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Step VALIDATE_LOCK completed
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Executing step CREATE_TENANCY
+2026-03-03 11:40:32 [INFO] middleware.oci_client: [DRY_RUN] create_child_tenancy: oci-reseller-9999 -> ocid1.tenancy.oc1..dry-run-71110957e3224e45
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Step CREATE_TENANCY completed
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Executing step BOOTSTRAP_IAM
+2026-03-03 11:40:32 [INFO] middleware.oci_client: [DRY_RUN] bootstrap_iam for ocid1.tenancy.oc1..dry-run-71110957e3224e45
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Step BOOTSTRAP_IAM completed
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Executing step APPLY_QUOTAS
+2026-03-03 11:40:32 [INFO] middleware.oci_client: [DRY_RUN] apply_quotas for ocid1.tenancy.oc1..dry-run-71110957e3224e45: 1 SKUs
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Step APPLY_QUOTAS completed
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Executing step FINALIZE
+2026-03-03 11:40:32 [INFO] middleware.provisioning: Job 3: Step FINALIZE completed
+2026-03-03 11:40:32 [INFO] middleware.daemon: Job test-dryrun-001 COMPLETED: tenancy=ocid1.tenancy.oc1..dry-run-71110957e3224e45
+2026-03-03 11:40:47 [INFO] middleware.daemon: Received signal 15, shutting down gracefully...
+2026-03-03 11:40:47 [INFO] middleware.daemon: Worker stopped.
+2026-03-03 11:45:11 [INFO] middleware.daemon: Dispatch: command=provision, service_id=88888, job_id=provision-88888-f1de9b05f339
+2026-03-03 11:51:02 [INFO] middleware.daemon: Dispatch: command=provision, service_id=1, job_id=provision-1-0f6185026b17
+2026-03-03 11:51:16 [INFO] middleware.daemon: Dispatch: command=provision, service_id=1, job_id=provision-1-ee8d8114abf9
+2026-03-03 11:53:24 [INFO] middleware.daemon: Worker started: id=Marketplace-57c73982, poll_interval=5s
+2026-03-03 12:37:04 [INFO] middleware.daemon: Dispatch: command=provision, service_id=50, job_id=provision-50-da687c66f524
+2026-03-03 12:40:26 [INFO] middleware.daemon: Dispatch: command=provision, service_id=51, job_id=provision-51-38302b03b64a
+2026-03-03 12:48:38 [INFO] middleware.daemon: Dispatch: command=provision, service_id=52, job_id=provision-52-11ed5a4fbd9a
+2026-03-03 12:48:38 [INFO] middleware.daemon: Processing job provision-52-11ed5a4fbd9a (db_id=13, service=52, attempt=1)
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Executing step VALIDATE_LOCK
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Step VALIDATE_LOCK completed
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Executing step CREATE_TENANCY
+2026-03-03 12:48:38 [INFO] middleware.oci_client: [DRY_RUN] create_child_tenancy: oci-reseller-52 -> ocid1.tenancy.oc1..dry-run-df7404e518314280
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Step CREATE_TENANCY completed
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Executing step BOOTSTRAP_IAM
+2026-03-03 12:48:38 [INFO] middleware.oci_client: [DRY_RUN] bootstrap_iam for ocid1.tenancy.oc1..dry-run-df7404e518314280
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Step BOOTSTRAP_IAM completed
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Executing step APPLY_QUOTAS
+2026-03-03 12:48:38 [INFO] middleware.oci_client: [DRY_RUN] apply_quotas for ocid1.tenancy.oc1..dry-run-df7404e518314280: 4 SKUs
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Step APPLY_QUOTAS completed
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Executing step FINALIZE
+2026-03-03 12:48:38 [INFO] middleware.provisioning: Job 13: Step FINALIZE completed
+2026-03-03 12:48:38 [INFO] middleware.daemon: Job provision-52-11ed5a4fbd9a COMPLETED: tenancy=ocid1.tenancy.oc1..dry-run-df7404e518314280
+2026-03-04 11:17:42 [INFO] middleware.daemon: Dispatch: command=add_balance, service_id=53, job_id=add_balance-53-44f1491fa8d2

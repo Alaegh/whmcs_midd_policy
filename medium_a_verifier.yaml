@@ -1,0 +1,1168 @@
+total_medium: 164
+generated_at: '2026-03-04 10:56:28'
+skus:
+- part_number: B88315
+  display_name: Compute - Bare Metal Standard - X5
+  quota_service: compute
+  quota_names:
+  - standard-e3-core-count-reservable
+  review_note: 'Tokens: deployment_type=bm, shape_family=standard, generation=x5. Filtrage: 65 candidats → filtre bm → 9 → filtre family=standard → 3 → élimination → 1 → 1 final. Quota: standard-e3-core-count-reservable
+    (score: 30). Desc OCI: "Reservable Cores for Standard.E3.Flex and BM.Standard.E3.128 Instances". Score: 30, 1 candidat(s)'
+- part_number: B88513
+  display_name: Compute - Bare Metal Standard - X7
+  quota_service: compute
+  quota_names:
+  - standard-e3-core-count-reservable
+  review_note: 'Tokens: deployment_type=bm, shape_family=standard, generation=x7. Filtrage: 65 candidats → filtre bm → 9 → filtre family=standard → 3 → élimination → 1 → 1 final. Quota: standard-e3-core-count-reservable
+    (score: 30). Desc OCI: "Reservable Cores for Standard.E3.Flex and BM.Standard.E3.128 Instances". Score: 30, 1 candidat(s)'
+- part_number: B88515
+  display_name: Compute - Bare Metal Dense I/O - X7
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=bm, shape_family=dense, generation=x7. Filtrage: 65 candidats → filtre bm → 9 → élimination → 3 → 3 final. Quota: bigdata-e6t-core-count (score: 20). Desc OCI: "Cores
+    for BM.BigData.E5T.32 Instances". Score: 20, 3 candidat(s). Autres: high-io1-core-count (vm≠bm, gen≠x7), high-io1-core-count-reservable (vm≠bm, gen≠x7)'
+- part_number: B90398
+  display_name: Compute - Bare Metal Standard - HPC - X7
+  quota_service: compute
+  quota_names:
+  - standard-e3-core-count-reservable
+  review_note: 'Tokens: deployment_type=bm, shape_family=standard, generation=x7. Filtrage: 65 candidats → filtre bm → 9 → filtre family=standard → 3 → élimination → 1 → 1 final. Quota: standard-e3-core-count-reservable
+    (score: 30). Desc OCI: "Reservable Cores for Standard.E3.Flex and BM.Standard.E3.128 Instances". Score: 30, 1 candidat(s)'
+- part_number: B96531
+  display_name: OCI - Compute - HPC - E5
+  quota_service: compute
+  quota_names:
+  - bigdata-e5t-core-count
+  review_note: 'Tokens: deployment_type=bm, shape_family=hpc, generation=e5. Filtrage: 65 candidats → filtre bm → 9 → filtre gen=e5 → 2 → élimination → 1 → 1 final. Quota: bigdata-e5t-core-count (score:
+    20). Desc OCI: "Cores for BM.BigData.E5T.128 Instances". Score: 20, 1 candidat(s)'
+- part_number: B109479
+  display_name: Compute - GPU - L40S
+  quota_service: compute
+  quota_names:
+  - gpu-l40s-nc-core-count-reservable
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-l40s-nc-core-count-reservable
+    (score: 25). Desc OCI: "Reservable GPUs for GPU.L40s non-clustered based BM Instances". Score: 25, matching faible mais IAM OK. Autres: gpu-l40s-nc-count, gpu-l40s-nc-reserved-count, gpu-b200-reserved-count
+    (+25)'
+- part_number: B109485
+  display_name: OCI - Compute - GPU - MI300X
+  quota_service: compute
+  quota_names:
+  - gpu-mi300x-core-count-reservable
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-mi300x-core-count-reservable
+    (score: 25). Desc OCI: "Reservable GPUs for GPU.MI300X based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: gpu-mi300x-count, gpu-mi300x-reserved-count, gpu-b200-reserved-count
+    (+25)'
+- part_number: B110519
+  display_name: OCI - Compute - GPU - H200
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 15). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 15, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B110978
+  display_name: OCI - Compute - GPU - B200
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 25). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 25, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B110979
+  display_name: OCI - Compute - GPU - GB200
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 15). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 15, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B111758
+  display_name: OCI- Compute - GPU - MI355X
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 15). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 15, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B111824
+  display_name: OCI - NVIDIA AI Enterprise - H100
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111825
+  display_name: OCI - NVIDIA AI Enterprise - L40S
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111826
+  display_name: OCI - NVIDIA AI Enterprise - A10
+  quota_service: compute
+  quota_names:
+  - gpu-a10-core-count-reservable
+  review_note: 'Tokens: deployment_type=vm, generation=a10. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=a10 → 6 → 6 final. Quota: gpu-a10-core-count-reservable (score: 15). Desc
+    OCI: "Reservable GPUs for GPU.A10 based VM and BM Instances". Score: 15, matching faible mais IAM OK. Autres: gpu-a10-count, gpu-a10-reserved-count, gpu-a100-v2-core-count-reservable (+2)'
+- part_number: B111827
+  display_name: OCI - NVIDIA AI Enterprise - A100 80
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111828
+  display_name: OCI - NVIDIA AI Enterprise - GB200
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111829
+  display_name: OCI - NVIDIA AI Enterprise - B200
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111830
+  display_name: OCI - NVIDIA AI Enterprise - H200
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111831
+  display_name: OCI - NVIDIA AI Enterprise - A100 40
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B112140
+  display_name: OCI - Compute - GPU - GB300
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 15). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 15, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B112237
+  display_name: Oracle Cloud Infrastructure - Compute - GPU - B300
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 15). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 15, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B88517
+  display_name: Compute - Bare Metal GPU Standard - X7
+  quota_service: compute
+  quota_names:
+  - bm-standard-b1-44-count
+  review_note: 'Tokens: deployment_type=bm, shape_family=standard, generation=x7. Filtrage: 191 candidats → filtre bm → 9 → filtre family=standard → 4 → 4 final. Quota: bm-standard-b1-44-count (score: 15).
+    Desc OCI: "BM.Standard.B1.44". Score: 15, 4 candidat(s). Autres: bm-standard-e2-64-count (gen≠x7), bm-standard1-36-count (gen≠x7), bm-standard2-52-count (gen≠x7)'
+- part_number: B88518
+  display_name: Compute - Virtual Machine GPU Standard - X7
+  quota_service: compute
+  quota_names:
+  - standard-a4-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=x7. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=standard → 88 → élimination → 56 → 56 final. Quota:
+    standard-a4-core-count (score: 15). Desc OCI: "Cores for Standard.A4 based VM and BM Instances". Score: 15, matching faible mais IAM OK. Autres: standard-a4-core-count-reservable (gen≠x7), standard-a4-core-reserved-count
+    (gen≠x7), standard-a4-memory-count (gen≠x7) (+52)'
+- part_number: B89734
+  display_name: Compute - GPU Standard - V2
+  quota_service: compute
+  quota_names:
+  - standard-a4-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=standard → 88 → élimination → 56 → 56 final. Quota: standard-a4-core-count
+    (score: 15). Desc OCI: "Cores for Standard.A4 based VM and BM Instances". Score: 15, matching faible mais IAM OK. Autres: standard-a4-core-count-reservable, standard-a4-core-reserved-count, standard-a4-memory-count
+    (+52)'
+- part_number: B92740
+  display_name: Compute - GPU - E3
+  quota_service: compute
+  quota_names:
+  - standard-e3-core-ad-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu, generation=e3. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e3 → 6 → 6 final. Quota: standard-e3-core-ad-count (score:
+    5). Desc OCI: "Cores for Standard.E3.Flex and BM.Standard.E3.128 Instances". Score: 5, matching faible mais IAM OK. Autres: standard-e3-core-count-reservable, standard-e3-core-reserved-count, standard-e3-memory-count
+    (+2)'
+- part_number: B93544
+  display_name: OCI - Compute - GPU - E4
+  quota_service: compute
+  quota_names:
+  - dense-io-e4-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu, generation=e4. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e4 → 12 → 12 final. Quota: dense-io-e4-core-count (score:
+    5). Desc OCI: "Cores for DenseIO.E4 based VM and BM Instances". Score: 5, matching faible mais IAM OK. Autres: dense-io-e4-core-count-reservable, dense-io-e4-core-reserved-count, dense-io-e4-memory-count
+    (+8)'
+- part_number: B95907
+  display_name: Compute - GPU - A100 - v2
+  quota_service: compute
+  quota_names:
+  - gpu-a100-v2-core-count-reservable
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → 35 final. Quota: gpu-a100-v2-core-count-reservable (score:
+    25). Desc OCI: "Reservable GPUs for GPU.A100 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: gpu-a100-v2-count, gpu-a100-v2-reserved-count, gpu-a10-core-count-reservable
+    (+31)'
+- part_number: B95909
+  display_name: Compute  - GPU - A10
+  quota_service: compute
+  quota_names:
+  - gpu-a10-core-count-reservable
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu, generation=a10. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=a10 → 6 → filtre family=gpu → 6 → 6 final. Quota: gpu-a10-core-count-reservable
+    (score: 25). Desc OCI: "Reservable GPUs for GPU.A10 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: gpu-a10-count, gpu-a10-reserved-count, gpu-a100-v2-core-count-reservable
+    (+2)'
+- part_number: B98415
+  display_name: Oracle Cloud Infrastructure - Compute - GPU - H100
+  quota_service: compute
+  quota_names:
+  - gpu-h100-core-count-reservable
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-h100-core-count-reservable
+    (score: 25). Desc OCI: "Reservable GPUs for H100 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: gpu-h100-count, gpu-h100-nc-core-count-reservable, gpu-h100-nc-count (+25)'
+- part_number: B109480
+  display_name: OCI - Compute - GPU - H100T
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 15). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 15, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B88318
+  display_name: Compute - Windows OS
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 65 candidats → filtre vm (exclu bm/dvh) → 55 → élimination → 3 → 3 final. Quota: bigdata-e6t-core-count (score: 20). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 20, 3 candidat(s). Autres: high-io1-core-count, high-io1-core-count-reservable'
+- part_number: B109530
+  display_name: Compute - Standard - A2 Memory
+  quota_service: compute
+  quota_names:
+  - standard-a2-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=a2. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=a2 → 14 → filtre family=standard → 8 → 8 final. Quota:
+    standard-a2-memory-count (score: 25). Desc OCI: "Memory for Standard A2 based VM Instances". Score: 25, matching faible mais IAM OK. Autres: standard-a2-memory-count-reservable, standard-a2-memory-regional-count,
+    standard-a2-memory-reserved-count (+4)'
+- part_number: B111130
+  display_name: OCI - Compute - Standard - E6 - Memory
+  quota_service: compute
+  quota_names:
+  - standard-e6-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=e6. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e6 → 7 → filtre family=standard → 6 → 6 final. Quota:
+    standard-e6-memory-count (score: 25). Desc OCI: "Memory for Standard.E6 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: standard-e6-memory-count-reservable, standard-e6-memory-reserved-count,
+    standard-e6-core-count (+2)'
+- part_number: B112146
+  display_name: OCI - Compute - Standard - A4 - Memory
+  quota_service: compute
+  quota_names:
+  - standard-a4-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=a4. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=a4 → 6 → filtre family=standard → 6 → 6 final. Quota:
+    standard-a4-memory-count (score: 25). Desc OCI: "Memory for Standard.A4 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: standard-a4-memory-count-reservable, standard-a4-memory-reserved-count,
+    standard-a4-core-count (+2)'
+- part_number: B88317
+  display_name: Compute - Virtual Machine Standard - X5
+  quota_service: compute
+  quota_names:
+  - standard-a4-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=x5. Filtrage: 65 candidats → filtre vm (exclu bm/dvh) → 55 → filtre family=standard → 25 → élimination → 15 → 15 final. Quota:
+    standard-a4-core-count (score: 30). Desc OCI: "Cores for Standard.A4 based VM and BM Instances". Score: 30, matching faible mais IAM OK. Autres: standard-a4-core-count-reservable (gen≠x5), standard-b1-core-count
+    (gen≠x5), standard-b1-core-count-reservable (gen≠x5) (+11)'
+- part_number: B88514
+  display_name: Compute - Virtual Machine Standard - X7
+  quota_service: compute
+  quota_names:
+  - standard-a4-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=x7. Filtrage: 65 candidats → filtre vm (exclu bm/dvh) → 55 → filtre family=standard → 25 → élimination → 15 → 15 final. Quota:
+    standard-a4-core-count (score: 30). Desc OCI: "Cores for Standard.A4 based VM and BM Instances". Score: 30, matching faible mais IAM OK. Autres: standard-a4-core-count-reservable (gen≠x7), standard-b1-core-count
+    (gen≠x7), standard-b1-core-count-reservable (gen≠x7) (+11)'
+- part_number: B88516
+  display_name: Compute - Virtual Machine Dense I/O - X7
+  quota_service: compute
+  quota_names:
+  - dense-io1-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=dense, generation=x7. Filtrage: 65 candidats → filtre vm (exclu bm/dvh) → 55 → filtre family=dense → 10 → élimination → 4 → 4 final. Quota: dense-io1-core-count
+    (score: 30). Desc OCI: "Cores for DenseIO1 based VM and BM Instances". Score: 30, 4 candidat(s). Autres: dense-io1-core-count-reservable (gen≠x7), dense-io2-core-count (gen≠x7), dense-io2-core-count-reservable
+    (gen≠x7)'
+- part_number: B91120
+  display_name: Compute - Virtual Machine Standard - B1
+  quota_service: compute
+  quota_names:
+  - standard-a4-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard. Filtrage: 65 candidats → filtre vm (exclu bm/dvh) → 55 → filtre family=standard → 25 → élimination → 15 → 15 final. Quota: standard-a4-core-count
+    (score: 30). Desc OCI: "Cores for Standard.A4 based VM and BM Instances". Score: 30, matching faible mais IAM OK. Autres: standard-a4-core-count-reservable, standard-b1-core-count, standard-b1-core-count-reservable
+    (+11)'
+- part_number: B92307
+  display_name: Compute - Standard - E3 - Memory
+  quota_service: compute
+  quota_names:
+  - standard-e3-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=e3. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e3 → 6 → filtre family=standard → 6 → 6 final. Quota:
+    standard-e3-memory-count (score: 25). Desc OCI: "Memory for Standard.E3.Flex and BM.Standard.E3.128 Instances". Score: 25, matching faible mais IAM OK. Autres: standard-e3-memory-count-reservable, standard-e3-memory-reserved-count,
+    standard-e3-core-ad-count (+2)'
+- part_number: B93114
+  display_name: Compute - Standard - E4  - Memory
+  quota_service: compute
+  quota_names:
+  - standard-e4-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=e4. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e4 → 12 → filtre family=standard → 6 → 6 final. Quota:
+    standard-e4-memory-count (score: 25). Desc OCI: "Memory for Standard.E4.Flex and BM.Standard.E4.128 Instances". Score: 25, matching faible mais IAM OK. Autres: standard-e4-memory-count-reservable, standard-e4-memory-reserved-count,
+    standard-e4-core-count (+2)'
+- part_number: B93122
+  display_name: Compute - Dense I/O - E4 - Memory
+  quota_service: compute
+  quota_names:
+  - dense-io-e4-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=dense, generation=e4. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e4 → 12 → filtre family=dense → 6 → 6 final. Quota: dense-io-e4-memory-count
+    (score: 25). Desc OCI: "Memory for DenseIO.E4 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: dense-io-e4-memory-count-reservable, dense-io-e4-memory-reserved-count, dense-io-e4-core-count
+    (+2)'
+- part_number: B93123
+  display_name: Compute - Dense I/O - E4 - NVMe
+  quota_service: compute
+  quota_names:
+  - dense-io-e4-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=dense, generation=e4. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e4 → 12 → filtre family=dense → 6 → 6 final. Quota: dense-io-e4-core-count
+    (score: 15). Desc OCI: "Cores for DenseIO.E4 based VM and BM Instances". Score: 15, matching faible mais IAM OK. Autres: dense-io-e4-core-count-reservable, dense-io-e4-core-reserved-count, dense-io-e4-memory-count
+    (+2)'
+- part_number: B93311
+  display_name: Compute - Optimized - X9 - OCPU
+  quota_service: compute
+  quota_names:
+  - optimized3-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=optimized, generation=x9. Filtrage: 65 candidats → filtre vm (exclu bm/dvh) → 55 → filtre family=optimized → 2 → 2 final. Quota: optimized3-core-count
+    (score: 30). Desc OCI: "Cores for Optimized3 based VM and BM Instances". Score: 30, 2 candidat(s). Autres: optimized3-core-count-reservable (gen≠x9)'
+- part_number: B93312
+  display_name: Compute - Optimized - X9 - Memory
+  quota_service: compute
+  quota_names:
+  - optimized3-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=optimized, generation=x9. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=optimized → 6 → 6 final. Quota: optimized3-memory-count
+    (score: 25). Desc OCI: "Memory for Optimized3 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: optimized3-memory-count-reservable (gen≠x9), optimized3-memory-reserved-count
+    (gen≠x9), optimized3-core-count (gen≠x9) (+2)'
+- part_number: B94176
+  display_name: Compute - Standard - X9 - OCPU
+  quota_service: compute
+  quota_names:
+  - standard-a4-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=x9. Filtrage: 65 candidats → filtre vm (exclu bm/dvh) → 55 → filtre family=standard → 25 → élimination → 15 → 15 final. Quota:
+    standard-a4-core-count (score: 30). Desc OCI: "Cores for Standard.A4 based VM and BM Instances". Score: 30, matching faible mais IAM OK. Autres: standard-a4-core-count-reservable (gen≠x9), standard-b1-core-count
+    (gen≠x9), standard-b1-core-count-reservable (gen≠x9) (+11)'
+- part_number: B94177
+  display_name: Compute - Standard - X9 - Memory
+  quota_service: compute
+  quota_names:
+  - standard-a4-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=x9. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=standard → 88 → élimination → 56 → 56 final. Quota:
+    standard-a4-memory-count (score: 25). Desc OCI: "Memory for Standard.A4 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: standard-a4-memory-count-reservable (gen≠x9), standard-a4-memory-reserved-count
+    (gen≠x9), standard-e3-memory-count (gen≠x9) (+52)'
+- part_number: B97384
+  display_name: Compute - Standard - E5 - OCPU
+  quota_service: compute
+  quota_names:
+  - standard-e5-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=e5. Filtrage: 65 candidats → filtre vm (exclu bm/dvh) → 55 → filtre gen=e5 → 8 → filtre family=standard → 3 → 3 final. Quota:
+    standard-e5-core-count (score: 30). Desc OCI: "Cores for Standard.E5 based VM and BM Instances". Score: 30, 3 candidat(s). Autres: standard-e5-core-count-reservable, standard-e5t-lm-v2-core-count'
+- part_number: B97385
+  display_name: Compute - Standard - E5 - Memory
+  quota_service: compute
+  quota_names:
+  - standard-e5-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=e5. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e5 → 18 → filtre family=standard → 8 → 8 final. Quota:
+    standard-e5-memory-count (score: 25). Desc OCI: "Memory for Standard.E5 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: standard-e5-memory-count-reservable, standard-e5-memory-reserved-count,
+    standard-e5t-lm-v2-memory-count (+4)'
+- part_number: B98203
+  display_name: Oracle Cloud Infrastructure - Compute - Dense I/O - E5 Memory
+  quota_service: compute
+  quota_names:
+  - dense-io-e5-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=dense, generation=e5. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e5 → 18 → filtre family=dense → 6 → 6 final. Quota: dense-io-e5-memory-count
+    (score: 25). Desc OCI: "Memory for DenseIO.E5 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: dense-io-e5-memory-count-reservable, dense-io-e5-memory-reserved-count, dense-io-e5-core-count
+    (+2)'
+- part_number: B98204
+  display_name: Oracle Cloud Infrastructure - Compute - Dense I/O - E5 NVMe
+  quota_service: compute
+  quota_names:
+  - dense-io-e5-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=dense, generation=e5. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e5 → 18 → filtre family=dense → 6 → 6 final. Quota: dense-io-e5-core-count
+    (score: 15). Desc OCI: "Cores for DenseIO.E5 based VM and BM Instances". Score: 15, matching faible mais IAM OK. Autres: dense-io-e5-core-count-reservable, dense-io-e5-core-reserved-count, dense-io-e5-memory-count
+    (+2)'
+- part_number: B110965
+  display_name: Oracle Compute Cloud@Customer - Compute - GPU.L40S
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 5). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 5, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B111452
+  display_name: Oracle Compute Cloud@Customer - Compute - E6 - Memory - Resource Commit
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm, generation=e6. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e6 → 7 → élimination → 1 → 1 final. Quota: bigdata-e6t-core-count (score:
+    5). Desc OCI: "Cores for BM.BigData.E5T.32 Instances". Score: 5, matching faible mais IAM OK'
+- part_number: B111453
+  display_name: Oracle Compute Cloud@Customer - Compute -E6 - Memory
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm, generation=e6. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e6 → 7 → élimination → 1 → 1 final. Quota: bigdata-e6t-core-count (score:
+    15). Desc OCI: "Cores for BM.BigData.E5T.32 Instances". Score: 15, 1 candidat(s)'
+- part_number: B111454
+  display_name: Oracle Compute Cloud@Customer - Compute - GPU.L40S - Resource Commit
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 5). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 5, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B111455
+  display_name: Oracle Compute Cloud@Customer - Compute - GPU.L40S
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 5). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 5, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B111456
+  display_name: Oracle Compute Cloud@Customer - Balanced Storage - Resource Commit
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111458
+  display_name: Oracle Compute Cloud@Customer - File Storage
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111459
+  display_name: Oracle Compute Cloud@Customer - Object Storage
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111460
+  display_name: Oracle Compute Cloud@Customer - Performance Storage - Resource Commit
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111463
+  display_name: Oracle Compute Cloud@Customer Infrastructure - GPU Compute with up to 4 GPUs, 48 GB GPU Memory, 104 OCPUs and 960 GB CPU Memory - Isolated
+  quota_service: compute
+  quota_names:
+  - gpu-b200-reserved-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=gpu. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre family=gpu → 35 → élimination → 29 → 29 final. Quota: gpu-b200-reserved-count
+    (score: 20). Desc OCI: "Reserved GPUs for GPU.B200 based BM Instances". Score: 20, matching faible mais IAM OK. Autres: gpu-b4-core-count-reservable, gpu-b4-count, gpu-b4-reserved-count (+25)'
+- part_number: B96479
+  display_name: Oracle Compute Cloud@Customer - Compute - Standard - E5
+  quota_service: compute
+  quota_names:
+  - standard-e5-core-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=e5. Filtrage: 65 candidats → filtre vm (exclu bm/dvh) → 55 → filtre gen=e5 → 8 → filtre family=standard → 3 → 3 final. Quota:
+    standard-e5-core-count (score: 30). Desc OCI: "Cores for Standard.E5 based VM and BM Instances". Score: 30, 3 candidat(s). Autres: standard-e5-core-count-reservable, standard-e5t-lm-v2-core-count'
+- part_number: B96480
+  display_name: Oracle Compute Cloud@Customer - Compute - Standard - E5 - Memory
+  quota_service: compute
+  quota_names:
+  - standard-e5-memory-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard, generation=e5. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → filtre gen=e5 → 18 → filtre family=standard → 8 → 8 final. Quota:
+    standard-e5-memory-count (score: 25). Desc OCI: "Memory for Standard.E5 based VM and BM Instances". Score: 25, matching faible mais IAM OK. Autres: standard-e5-memory-count-reservable, standard-e5-memory-reserved-count,
+    standard-e5t-lm-v2-memory-count (+4)'
+- part_number: B96483
+  display_name: Oracle Compute Cloud@Customer - File Storage
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B96484
+  display_name: Oracle Compute Cloud@Customer - Object Storage - Storage
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B96485
+  display_name: Oracle Compute Cloud@Customer - Load Balancer
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 191 candidats → filtre vm (exclu bm/dvh) → 171 → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32
+    Instances". Score: 5, matching faible mais IAM OK. Autres: custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B88299
+  display_name: Oracle Data Integrator Cloud Service
+  quota_service: data-integration
+  quota_names:
+  - dis-workspace-count
+  review_note: 'Filtrage: 1 candidats → 1 final. Quota: dis-workspace-count (score: 5). Desc OCI: "Data Integration Workspace Count". Score: 5, matching faible mais IAM OK'
+- part_number: B88406
+  display_name: Oracle Data Integrator Cloud Service - BYOL
+  quota_service: data-integration
+  quota_names:
+  - dis-workspace-count
+  review_note: 'Filtrage: 1 candidats → 1 final. Quota: dis-workspace-count (score: 5). Desc OCI: "Data Integration Workspace Count". Score: 5, matching faible mais IAM OK'
+- part_number: B110316
+  display_name: Oracle Autonomous AI Database - Developer
+  quota_service: database
+  quota_names:
+  - adb-developer-count
+  review_note: 'Filtrage: 63 candidats → élimination → 19 → 19 final. Quota: adb-developer-count (score: 30). Desc OCI: "Developer Autonomous Database Instance Count". Score: 30, matching faible mais IAM
+    OK. Autres: adb-free-count, adw-ecpu-count, adw-exacc-ecpu-count (+15)'
+- part_number: B95701
+  display_name: Oracle Autonomous AI Lakehouse - ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B95702
+  display_name: Oracle Autonomous AI Transaction Processing - ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B95703
+  display_name: Oracle Autonomous AI Lakehouse - ECPU -BYOL
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B95704
+  display_name: Oracle Autonomous AI Transaction Processing - ECPU - BYOL
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B95712
+  display_name: Oracle Autonomous AI Lakehouse - Dedicated - ECPU
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 8 → 8 final. Quota: adw-dedicated-ecpu-count (score: 40). Desc OCI: "Autonomous Data Warehouse (Dedicated) ECPU Count". Score: 40, matching faible mais
+    IAM OK. Autres: atp-dedicated-ecpu-count, adw-ecpu-count, adw-exacc-ecpu-count (+4)'
+- part_number: B95713
+  display_name: Oracle Autonomous AI Transaction Processing - Dedicated - ECPU
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 8 → 8 final. Quota: adw-dedicated-ecpu-count (score: 40). Desc OCI: "Autonomous Data Warehouse (Dedicated) ECPU Count". Score: 40, matching faible mais
+    IAM OK. Autres: atp-dedicated-ecpu-count, adw-ecpu-count, adw-exacc-ecpu-count (+4)'
+- part_number: B95714
+  display_name: Oracle Autonomous AI Lakehouse - Dedicated - ECPU - BYOL
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 8 → 8 final. Quota: adw-dedicated-ecpu-count (score: 40). Desc OCI: "Autonomous Data Warehouse (Dedicated) ECPU Count". Score: 40, matching faible mais
+    IAM OK. Autres: atp-dedicated-ecpu-count, adw-ecpu-count, adw-exacc-ecpu-count (+4)'
+- part_number: B95715
+  display_name: Oracle Autonomous AI Transaction Processing - Dedicated - ECPU - BYOL
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 8 → 8 final. Quota: adw-dedicated-ecpu-count (score: 40). Desc OCI: "Autonomous Data Warehouse (Dedicated) ECPU Count". Score: 40, matching faible mais
+    IAM OK. Autres: atp-dedicated-ecpu-count, adw-ecpu-count, adw-exacc-ecpu-count (+4)'
+- part_number: B99593
+  display_name: Oracle Globally Distributed Autonomous AI Transaction Processing - Dedicated
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 8 → 8 final. Quota: adw-dedicated-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse (Dedicated) ECPU Count". Score: 30, matching faible mais
+    IAM OK. Autres: atp-dedicated-ecpu-count, adw-ecpu-count, adw-exacc-ecpu-count (+4)'
+- part_number: B99594
+  display_name: Oracle Globally Distributed Autonomous AI Transaction Processing - Dedicated - BYOL
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 8 → 8 final. Quota: adw-dedicated-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse (Dedicated) ECPU Count". Score: 30, matching faible mais
+    IAM OK. Autres: atp-dedicated-ecpu-count, adw-ecpu-count, adw-exacc-ecpu-count (+4)'
+- part_number: B99595
+  display_name: Oracle Globally Distributed Autonomous AI Lakehouse - Dedicated
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 8 → 8 final. Quota: adw-dedicated-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse (Dedicated) ECPU Count". Score: 30, matching faible mais
+    IAM OK. Autres: atp-dedicated-ecpu-count, adw-ecpu-count, adw-exacc-ecpu-count (+4)'
+- part_number: B99596
+  display_name: Oracle Globally Distributed Autonomous AI Lakehouse - Dedicated - BYOL
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 8 → 8 final. Quota: adw-dedicated-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse (Dedicated) ECPU Count". Score: 30, matching faible mais
+    IAM OK. Autres: atp-dedicated-ecpu-count, adw-ecpu-count, adw-exacc-ecpu-count (+4)'
+- part_number: B99708
+  display_name: Oracle Autonomous AI JSON Database - ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B109635
+  display_name: Oracle Base Database Service on Ampere A1 - Developer
+  quota_service: database
+  quota_names:
+  - vm-standard-a1-ocpu-count
+  review_note: 'Tokens: deployment_type=vm, generation=a1. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → filtre gen=a1 → 1 → 1 final. Quota: vm-standard-a1-ocpu-count (score: 5). Desc OCI: "VM.Standard.A1.Flex
+    OCPU Count". Score: 5, matching faible mais IAM OK'
+- part_number: B111584
+  display_name: Oracle Base Database Service - Database Storage
+  quota_service: database
+  quota_names:
+  - atp-dedicated-total-storage-gb
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 2 candidats → filtre vm (exclu bm/dvh) → 2 → 2 final. Quota: atp-dedicated-total-storage-gb (score: 25). Desc OCI: "Autonomous Transaction Processing
+    (Dedicated) total storage (GB)". Score: 25, 2 candidat(s). Autres: vm-block-storage-gb'
+- part_number: B111586
+  display_name: Oracle Base Database Service - Enterprise - ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 9 candidats → filtre vm (exclu bm/dvh) → 9 → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU
+    Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count, ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B111587
+  display_name: Oracle Base Database Service - High Performance - ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 9 candidats → filtre vm (exclu bm/dvh) → 9 → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU
+    Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count, ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B111588
+  display_name: Oracle Base Database Service - BYOL - ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 9 candidats → filtre vm (exclu bm/dvh) → 9 → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU
+    Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count, ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B90569
+  display_name: Oracle Base Database Service - Standard
+  quota_service: database
+  quota_names:
+  - vm-standard-e6-ocpu-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → filtre family=standard → 9 → élimination → 5 → 5 final. Quota: vm-standard-e6-ocpu-count
+    (score: 15). Desc OCI: "VM.Standard.E6.flex OCPU Count". Score: 15, 5 candidat(s). Autres: vm-standard-x86-ecpu-count, vm-standard1-ocpu-count, vm-standard2-ocpu-count (+1)'
+- part_number: B90570
+  display_name: Oracle Base Database Service - Enterprise
+  quota_service: database
+  quota_names:
+  - exadbxs-total-cpu-base-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → élimination → 17 → 17 final. Quota: exadbxs-total-cpu-base-count (score: 15). Desc OCI: "Exadata on Exascale
+    Infrastructure - Total CPU Count". Score: 15, matching faible mais IAM OK. Autres: exadbxs-vm-instance-base-count, adw-ecpu-count, adw-exacc-ecpu-count (+13)'
+- part_number: B90571
+  display_name: Oracle Base Database Service - High Performance
+  quota_service: database
+  quota_names:
+  - exadbxs-total-cpu-base-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → élimination → 17 → 17 final. Quota: exadbxs-total-cpu-base-count (score: 15). Desc OCI: "Exadata on Exascale
+    Infrastructure - Total CPU Count". Score: 15, matching faible mais IAM OK. Autres: exadbxs-vm-instance-base-count, adw-ecpu-count, adw-exacc-ecpu-count (+13)'
+- part_number: B90572
+  display_name: Oracle Base Database Service - Extreme Performance
+  quota_service: database
+  quota_names:
+  - exadbxs-total-cpu-base-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → élimination → 17 → 17 final. Quota: exadbxs-total-cpu-base-count (score: 15). Desc OCI: "Exadata on Exascale
+    Infrastructure - Total CPU Count". Score: 15, matching faible mais IAM OK. Autres: exadbxs-vm-instance-base-count, adw-ecpu-count, adw-exacc-ecpu-count (+13)'
+- part_number: B90573
+  display_name: Oracle Base Database Service - BYOL
+  quota_service: database
+  quota_names:
+  - exadbxs-total-cpu-base-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → élimination → 17 → 17 final. Quota: exadbxs-total-cpu-base-count (score: 15). Desc OCI: "Exadata on Exascale
+    Infrastructure - Total CPU Count". Score: 15, matching faible mais IAM OK. Autres: exadbxs-vm-instance-base-count, adw-ecpu-count, adw-exacc-ecpu-count (+13)'
+- part_number: B97197
+  display_name: Oracle Base Database Service on Arm - Enterprise
+  quota_service: database
+  quota_names:
+  - exadbxs-total-cpu-base-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → élimination → 17 → 17 final. Quota: exadbxs-total-cpu-base-count (score: 15). Desc OCI: "Exadata on Exascale
+    Infrastructure - Total CPU Count". Score: 15, matching faible mais IAM OK. Autres: exadbxs-vm-instance-base-count, adw-ecpu-count, adw-exacc-ecpu-count (+13)'
+- part_number: B97198
+  display_name: Oracle Base Database Service on Arm - High Performance
+  quota_service: database
+  quota_names:
+  - exadbxs-total-cpu-base-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → élimination → 17 → 17 final. Quota: exadbxs-total-cpu-base-count (score: 15). Desc OCI: "Exadata on Exascale
+    Infrastructure - Total CPU Count". Score: 15, matching faible mais IAM OK. Autres: exadbxs-vm-instance-base-count, adw-ecpu-count, adw-exacc-ecpu-count (+13)'
+- part_number: B97199
+  display_name: Oracle Base Database Service on Arm - Extreme Performance
+  quota_service: database
+  quota_names:
+  - exadbxs-total-cpu-base-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → élimination → 17 → 17 final. Quota: exadbxs-total-cpu-base-count (score: 15). Desc OCI: "Exadata on Exascale
+    Infrastructure - Total CPU Count". Score: 15, matching faible mais IAM OK. Autres: exadbxs-vm-instance-base-count, adw-ecpu-count, adw-exacc-ecpu-count (+13)'
+- part_number: B97200
+  display_name: Oracle Base Database Service on Arm - BYOL
+  quota_service: database
+  quota_names:
+  - exadbxs-total-cpu-base-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → élimination → 17 → 17 final. Quota: exadbxs-total-cpu-base-count (score: 15). Desc OCI: "Exadata on Exascale
+    Infrastructure - Total CPU Count". Score: 15, matching faible mais IAM OK. Autres: exadbxs-vm-instance-base-count, adw-ecpu-count, adw-exacc-ecpu-count (+13)'
+- part_number: B110662
+  display_name: Oracle Exadata Cloud@Customer Database ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B110663
+  display_name: Oracle Exadata Cloud@Customer Database ECPU - BYOL
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B89980
+  display_name: Oracle Database Exadata Cloud at Customer - Database OCPU
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x11m-count
+  review_note: 'Filtrage: 63 candidats → élimination → 37 → 37 final. Quota: exadata-database-server-x11m-count (score: 35). Desc OCI: "Exadata X11M Database Server Count - 760 ECPU Cores". Score: 35, matching
+    faible mais IAM OK. Autres: exadata-database-server-x8m-count, adw-exacc-ocpu-count, adw-ocpu-count (+33)'
+- part_number: B89981
+  display_name: Oracle Database Exadata Cloud at Customer - Database OCPU - BYOL
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x11m-count
+  review_note: 'Filtrage: 63 candidats → élimination → 37 → 37 final. Quota: exadata-database-server-x11m-count (score: 35). Desc OCI: "Exadata X11M Database Server Count - 760 ECPU Cores". Score: 35, matching
+    faible mais IAM OK. Autres: exadata-database-server-x8m-count, adw-exacc-ocpu-count, adw-ocpu-count (+33)'
+- part_number: B91363
+  display_name: Gen 2 Exadata Cloud at Customer - Database OCPU
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x11m-count
+  review_note: 'Filtrage: 63 candidats → élimination → 37 → 37 final. Quota: exadata-database-server-x11m-count (score: 25). Desc OCI: "Exadata X11M Database Server Count - 760 ECPU Cores". Score: 25, matching
+    faible mais IAM OK. Autres: exadata-database-server-x8m-count, adw-exacc-ocpu-count, adw-ocpu-count (+33)'
+- part_number: B91364
+  display_name: Gen 2 Exadata Cloud at Customer - Database OCPU - BYOL
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x11m-count
+  review_note: 'Filtrage: 63 candidats → élimination → 37 → 37 final. Quota: exadata-database-server-x11m-count (score: 25). Desc OCI: "Exadata X11M Database Server Count - 760 ECPU Cores". Score: 25, matching
+    faible mais IAM OK. Autres: exadata-database-server-x8m-count, adw-exacc-ocpu-count, adw-ocpu-count (+33)'
+- part_number: B95708
+  display_name: Oracle Autonomous AI Lakehouse - Exadata Cloud@Customer - ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B95709
+  display_name: Oracle Autonomous AI Transaction Processing - Exadata Cloud@Customer - ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B95710
+  display_name: Oracle Autonomous AI Lakehouse - Exadata Cloud@Customer - ECPU - BYOL
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B95711
+  display_name: Oracle Autonomous AI Transaction Processing - Exadata Cloud@Customer - ECPU - BYOL
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B109187
+  display_name: MySQL Database - AWS - Ingress private endpoint
+  quota_service: mysql
+  quota_names:
+  - mysql-16-count
+  review_note: 'Filtrage: 70 candidats → élimination → 15 → 15 final. Quota: mysql-16-count (score: 15). Desc OCI: "MySQL.16 Instances Count". Score: 15, matching faible mais IAM OK. Autres: mysql-192-count,
+    mysql-2-count, mysql-256-count (+11)'
+- part_number: B109188
+  display_name: MySQL Database - AWS - Egress private endpoint
+  quota_service: mysql
+  quota_names:
+  - mysql-16-count
+  review_note: 'Filtrage: 70 candidats → élimination → 15 → 15 final. Quota: mysql-16-count (score: 15). Desc OCI: "MySQL.16 Instances Count". Score: 15, matching faible mais IAM OK. Autres: mysql-192-count,
+    mysql-2-count, mysql-256-count (+11)'
+- part_number: B109458
+  display_name: MySQL Database - AWS - Private inbound and outbound network traffic
+  quota_service: mysql
+  quota_names:
+  - mysql-16-count
+  review_note: 'Filtrage: 70 candidats → élimination → 15 → 15 final. Quota: mysql-16-count (score: 10). Desc OCI: "MySQL.16 Instances Count". Score: 10, matching faible mais IAM OK. Autres: mysql-192-count,
+    mysql-2-count, mysql-256-count (+11)'
+- part_number: B96158
+  display_name: MySQL Database - AWS - ECPU
+  quota_service: mysql
+  quota_names:
+  - mysql-16-count
+  review_note: 'Filtrage: 69 candidats → élimination → 14 → 14 final. Quota: mysql-16-count (score: 15). Desc OCI: "MySQL.16 Instances Count". Score: 15, matching faible mais IAM OK. Autres: mysql-192-count,
+    mysql-2-count, mysql-256-count (+10)'
+- part_number: B96159
+  display_name: MySQL Database - AWS - Outbound Data Transfer - Inter AWS Region
+  quota_service: mysql
+  quota_names:
+  - mysql-16-count
+  review_note: 'Filtrage: 70 candidats → élimination → 15 → 15 final. Quota: mysql-16-count (score: 10). Desc OCI: "MySQL.16 Instances Count". Score: 10, matching faible mais IAM OK. Autres: mysql-192-count,
+    mysql-2-count, mysql-256-count (+11)'
+- part_number: B96160
+  display_name: MySQL Database - AWS - Outbound Data Transfer - To Internet
+  quota_service: mysql
+  quota_names:
+  - mysql-16-count
+  review_note: 'Filtrage: 70 candidats → élimination → 15 → 15 final. Quota: mysql-16-count (score: 10). Desc OCI: "MySQL.16 Instances Count". Score: 10, matching faible mais IAM OK. Autres: mysql-192-count,
+    mysql-2-count, mysql-256-count (+11)'
+- part_number: B91372
+  display_name: Database - Marketplace Compute Image - Microsoft SQL Enterprise
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=micro. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → élimination → 17 → 17 final. Quota: adw-ecpu-count (score: 5). Desc OCI: "Autonomous
+    Data Warehouse ECPU Count". Score: 5, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count, adw-exacc-ocpu-count, adw-ocpu-count (+13)'
+- part_number: B91373
+  display_name: Database - Marketplace Compute Image - Microsoft SQL Standard
+  quota_service: database
+  quota_names:
+  - vm-standard-e6-ocpu-count
+  review_note: 'Tokens: deployment_type=vm, shape_family=standard. Filtrage: 63 candidats → filtre vm (exclu bm/dvh) → 61 → filtre family=standard → 9 → élimination → 5 → 5 final. Quota: vm-standard-e6-ocpu-count
+    (score: 15). Desc OCI: "VM.Standard.E6.flex OCPU Count". Score: 15, 5 candidat(s). Autres: vm-standard-x86-ecpu-count, vm-standard1-ocpu-count, vm-standard2-ocpu-count (+1)'
+- part_number: B90777
+  display_name: Exadata Database Cloud Service - Base System
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x11m-count
+  review_note: 'Filtrage: 75 candidats → élimination → 45 → 45 final. Quota: exadata-database-server-x11m-count (score: 35). Desc OCI: "Exadata X11M Database Server Count - 760 ECPU Cores". Score: 35, matching
+    faible mais IAM OK. Autres: exadata-database-server-x8m-count, exadata-base-48-count, exadatacc-base-x7-count (+41)'
+- part_number: B110627
+  display_name: Exadata Cloud Infrastructure - Database Server - X11M
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x11m-count
+  review_note: 'Filtrage: 75 candidats → élimination → 45 → 45 final. Quota: exadata-database-server-x11m-count (score: 45). Desc OCI: "Exadata X11M Database Server Count - 760 ECPU Cores". Score: 45, matching
+    faible mais IAM OK. Autres: exadata-database-server-x8m-count, exadata-storage-server-x11m-hc-count, exadata-base-48-count (+41)'
+- part_number: B110629
+  display_name: Exadata Cloud Infrastructure - Storage Server - X11M
+  quota_service: database
+  quota_names:
+  - exadata-storage-server-x11m-hc-count
+  review_note: 'Filtrage: 75 candidats → élimination → 45 → 45 final. Quota: exadata-storage-server-x11m-hc-count (score: 45). Desc OCI: "Exadata X11M-HC Storage Server Count - 80 TB". Score: 45, matching
+    faible mais IAM OK. Autres: exadata-database-server-x11m-count, exadata-storage-server-x8m-count, exadata-database-server-x8m-count (+41)'
+- part_number: B89999
+  display_name: Quarter Rack - X7
+  quota_service: database
+  quota_names:
+  - exadata-quarter2-92-x7-count
+  review_note: 'Tokens: generation=x7. Filtrage: 75 candidats → filtre gen=x7 → 5 → 5 final. Quota: exadata-quarter2-92-x7-count (score: 15). Desc OCI: "Exadata.Quarter2.92 - X7 Instance Count". Score:
+    15, 5 candidat(s). Autres: exadata-full2-368-x7-count, exadata-half2-184-x7-count, exadatacc-base-x7-count (+1)'
+- part_number: B90000
+  display_name: Half Rack - X7
+  quota_service: database
+  quota_names:
+  - exadata-half2-184-x7-count
+  review_note: 'Tokens: generation=x7. Filtrage: 75 candidats → filtre gen=x7 → 5 → 5 final. Quota: exadata-half2-184-x7-count (score: 15). Desc OCI: "Exadata.Half2.184 - X7 Instance Count". Score: 15,
+    5 candidat(s). Autres: exadata-full2-368-x7-count, exadata-quarter2-92-x7-count, exadatacc-base-x7-count (+1)'
+- part_number: B90001
+  display_name: Full Rack - X7
+  quota_service: database
+  quota_names:
+  - exadata-full2-368-x7-count
+  review_note: 'Tokens: generation=x7. Filtrage: 75 candidats → filtre gen=x7 → 5 → 5 final. Quota: exadata-full2-368-x7-count (score: 15). Desc OCI: "Exadata.Full2.368 - X7 Instance Count". Score: 15,
+    5 candidat(s). Autres: exadata-half2-184-x7-count, exadata-quarter2-92-x7-count, exadatacc-base-x7-count (+1)'
+- part_number: B91535
+  display_name: Quarter Rack - X8
+  quota_service: database
+  quota_names:
+  - exadata-quarter3-100-x8-count
+  review_note: 'Tokens: generation=x8. Filtrage: 75 candidats → filtre gen=x8 → 10 → 10 final. Quota: exadata-quarter3-100-x8-count (score: 15). Desc OCI: "Exadata.Quarter3.100 - X8 Instance Count". Score:
+    15, matching faible mais IAM OK. Autres: exadata-database-server-x8m-count, exadata-full3-400-x8-count, exadata-half3-200-x8-count (+6)'
+- part_number: B91536
+  display_name: Half Rack - X8
+  quota_service: database
+  quota_names:
+  - exadata-half3-200-x8-count
+  review_note: 'Tokens: generation=x8. Filtrage: 75 candidats → filtre gen=x8 → 10 → 10 final. Quota: exadata-half3-200-x8-count (score: 15). Desc OCI: "Exadata.Half3.200 - X8 Instance Count". Score: 15,
+    matching faible mais IAM OK. Autres: exadata-database-server-x8m-count, exadata-full3-400-x8-count, exadata-quarter3-100-x8-count (+6)'
+- part_number: B91537
+  display_name: Full Rack - X8
+  quota_service: database
+  quota_names:
+  - exadata-full3-400-x8-count
+  review_note: 'Tokens: generation=x8. Filtrage: 75 candidats → filtre gen=x8 → 10 → 10 final. Quota: exadata-full3-400-x8-count (score: 15). Desc OCI: "Exadata.Full3.400 - X8 Instance Count". Score: 15,
+    matching faible mais IAM OK. Autres: exadata-database-server-x8m-count, exadata-half3-200-x8-count, exadata-quarter3-100-x8-count (+6)'
+- part_number: B92380
+  display_name: Exadata Database Cloud Service - Quarter Rack  - X8M
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x8m-count
+  review_note: 'Filtrage: 75 candidats → élimination → 45 → 45 final. Quota: exadata-database-server-x8m-count (score: 35). Desc OCI: "Exadata X8M Database Server Count - 50 Cores". Score: 35, matching
+    faible mais IAM OK. Autres: exadata-database-server-x11m-count, exadata-quarter1-84-x6-count, exadata-quarter2-92-x7-count (+41)'
+- part_number: B92381
+  display_name: Exadata Database Cloud Service - Database Server - X8M
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x8m-count
+  review_note: 'Filtrage: 75 candidats → élimination → 45 → 45 final. Quota: exadata-database-server-x8m-count (score: 55). Desc OCI: "Exadata X8M Database Server Count - 50 Cores". Score: 55, matching
+    faible mais IAM OK. Autres: exadata-database-server-x11m-count, exadata-storage-server-x8m-count, exadatacc-base-x8m-count (+41)'
+- part_number: B92382
+  display_name: Exadata Database Cloud Service - Storage Server - X8M
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x8m-count
+  review_note: 'Filtrage: 75 candidats → élimination → 45 → 45 final. Quota: exadata-database-server-x8m-count (score: 45). Desc OCI: "Exadata X8M Database Server Count - 50 Cores". Score: 45, matching
+    faible mais IAM OK. Autres: exadata-storage-server-x8m-count, exadata-database-server-x11m-count, exadata-storage-server-x11m-hc-count (+41)'
+- part_number: B93380
+  display_name: Exadata Cloud Infrastructure - Quarter Rack - X9M
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x9m-count
+  review_note: 'Filtrage: 75 candidats → élimination → 49 → 49 final. Quota: exadata-database-server-x9m-count (score: 25). Desc OCI: "Exadata X9M Database Server Count - 126 Cores". Score: 25, matching
+    faible mais IAM OK. Autres: exadata-quarter1-84-x6-count, exadata-quarter2-92-x7-count, exadata-quarter3-100-x8-count (+45)'
+- part_number: B93381
+  display_name: Exadata Cloud Infrastructure - Database Server - X9M
+  quota_service: database
+  quota_names:
+  - exadata-database-server-x9m-count
+  review_note: 'Filtrage: 75 candidats → élimination → 49 → 49 final. Quota: exadata-database-server-x9m-count (score: 45). Desc OCI: "Exadata X9M Database Server Count - 126 Cores". Score: 45, matching
+    faible mais IAM OK. Autres: exadata-database-server-x11m-count, exadata-database-server-x8m-count, exadata-storage-server-x9m-count (+45)'
+- part_number: B93382
+  display_name: Exadata Cloud Infrastructure - Storage Server - X9M
+  quota_service: database
+  quota_names:
+  - exadata-storage-server-x9m-count
+  review_note: 'Filtrage: 75 candidats → élimination → 49 → 49 final. Quota: exadata-storage-server-x9m-count (score: 45). Desc OCI: "Exadata X9M Storage Server Count - 64 TB". Score: 45, matching faible
+    mais IAM OK. Autres: exadata-database-server-x9m-count, exadata-storage-server-x11m-hc-count, exadata-storage-server-x8m-count (+45)'
+- part_number: B109356
+  display_name: Oracle Exadata Exascale Database ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B109357
+  display_name: Oracle Exadata Exascale Database ECPU - BYOL
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B110632
+  display_name: Exadata Database ECPU - Dedicated Infrastructure - BYOL
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 8 → 8 final. Quota: adw-dedicated-ecpu-count (score: 40). Desc OCI: "Autonomous Data Warehouse (Dedicated) ECPU Count". Score: 40, matching faible mais
+    IAM OK. Autres: atp-dedicated-ecpu-count, adw-ecpu-count, adw-exacc-ecpu-count (+4)'
+- part_number: B110989
+  display_name: Oracle Globally Distributed Exadata Exascale Database ECPU
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B110990
+  display_name: Oracle Globally Distributed Exadata Exascale Database ECPU - BYOL
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 30). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 30, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B88592
+  display_name: Exadata Database OCPU - Dedicated Infrastructure
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ocpu-count
+  review_note: 'Filtrage: 63 candidats → élimination → 41 → 41 final. Quota: adw-dedicated-ocpu-count (score: 25). Desc OCI: "Autonomous Data Warehouse (Dedicated) OCPU Count". Score: 25, matching faible
+    mais IAM OK. Autres: atp-dedicated-ocpu-count, exadata-database-server-x11m-count, exadata-database-server-x8m-count (+37)'
+- part_number: B88847
+  display_name: Exadata Database OCPU - Dedicated Infrastructure - BYOL
+  quota_service: database
+  quota_names:
+  - adw-dedicated-ocpu-count
+  review_note: 'Filtrage: 63 candidats → élimination → 41 → 41 final. Quota: adw-dedicated-ocpu-count (score: 25). Desc OCI: "Autonomous Data Warehouse (Dedicated) OCPU Count". Score: 25, matching faible
+    mais IAM OK. Autres: atp-dedicated-ocpu-count, exadata-database-server-x11m-count, exadata-database-server-x8m-count (+37)'
+- part_number: B107951
+  display_name: Oracle Exadata Exascale VM Filesystem Storage
+  quota_service: database
+  quota_names:
+  - atp-dedicated-total-storage-gb
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 2 candidats → filtre vm (exclu bm/dvh) → 2 → 2 final. Quota: atp-dedicated-total-storage-gb (score: 25). Desc OCI: "Autonomous Transaction Processing
+    (Dedicated) total storage (GB)". Score: 25, 2 candidat(s). Autres: vm-block-storage-gb'
+- part_number: B109355
+  display_name: Oracle Exadata Exascale RDMA Compute Infrastructure
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Tokens: deployment_type=vm. Filtrage: 9 candidats → filtre vm (exclu bm/dvh) → 9 → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 20). Desc OCI: "Autonomous Data Warehouse ECPU
+    Count". Score: 20, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count, ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B109375
+  display_name: Oracle Exadata Exascale Additional Flash Cache
+  quota_service: database
+  quota_names:
+  - exadata-base-48-count
+  review_note: 'Filtrage: 75 candidats → élimination → 45 → 45 final. Quota: exadata-base-48-count (score: 15). Desc OCI: "Exadata.Base.48 Instance Count". Score: 15, matching faible mais IAM OK. Autres:
+    exadata-database-server-x11m-count, exadata-database-server-x8m-count, exadata-full1-336-x6-count (+41)'
+- part_number: B96157
+  display_name: MySQL HeatWave - AWS
+  quota_service: mysql
+  quota_names:
+  - mysql-heatwave-32gb-count
+  review_note: 'Filtrage: 70 candidats → élimination → 15 → 15 final. Quota: mysql-heatwave-32gb-count (score: 25). Desc OCI: "MySQL HeatWave 32GB Nodes Count". Score: 25, matching faible mais IAM OK. Autres:
+    mysql-heatwave-512gb-count, mysql-heatwave-free-count, mysql-16-count (+11)'
+- part_number: B96626
+  display_name: OCI - HeatWave
+  quota_service: mysql
+  quota_names:
+  - mysql-database-for-heatwave-bm-standard-count
+  review_note: 'Filtrage: 70 candidats → 70 final. Quota: mysql-database-for-heatwave-bm-standard-count (score: 15). Desc OCI: "MySQL Database for HeatWave BM.Standard Nodes Count". Score: 15, matching
+    faible mais IAM OK. Autres: mysql-database-for-heatwave-bm-standard-e3-count, mysql-database-for-heatwave-vm-standard-count, mysql-database-for-heatwave-vm-standard-e3-count (+66)'
+- part_number: B108004
+  display_name: OCI Managed Service for Mac - M2 Pro
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Filtrage: 186 candidats → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32 Instances". Score: 5, matching faible mais IAM OK. Autres:
+    custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111230
+  display_name: OCI - Managed Service for Mac North America - Mac Server M3 Ultra 256GB
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Filtrage: 186 candidats → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32 Instances". Score: 5, matching faible mais IAM OK. Autres:
+    custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B111242
+  display_name: OCI - Managed Service for Mac North America - Mac Server M4 Pro 4TB
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Filtrage: 186 candidats → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32 Instances". Score: 5, matching faible mais IAM OK. Autres:
+    custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
+- part_number: B108030
+  display_name: MySQL Database - ECPU
+  quota_service: mysql
+  quota_names:
+  - mysql-16-count
+  review_note: 'Filtrage: 69 candidats → élimination → 14 → 14 final. Quota: mysql-16-count (score: 15). Desc OCI: "MySQL.16 Instances Count". Score: 15, matching faible mais IAM OK. Autres: mysql-192-count,
+    mysql-2-count, mysql-256-count (+10)'
+- part_number: B109169
+  display_name: MySQL Database - Outbound Data Transfer - Inter OCI Region
+  quota_service: mysql
+  quota_names:
+  - mysql-16-count
+  review_note: 'Filtrage: 70 candidats → élimination → 15 → 15 final. Quota: mysql-16-count (score: 15). Desc OCI: "MySQL.16 Instances Count". Score: 15, matching faible mais IAM OK. Autres: mysql-192-count,
+    mysql-2-count, mysql-256-count (+11)'
+- part_number: B110625
+  display_name: OCI - MySQL Database - Database Management for MySQL HeatWave
+  quota_service: mysql
+  quota_names:
+  - mysql-heatwave-32gb-count
+  review_note: 'Filtrage: 69 candidats → élimination → 14 → 14 final. Quota: mysql-heatwave-32gb-count (score: 35). Desc OCI: "MySQL HeatWave 32GB Nodes Count". Score: 35, matching faible mais IAM OK. Autres:
+    mysql-heatwave-512gb-count, mysql-heatwave-free-count, mysql-16-count (+10)'
+- part_number: B90555
+  display_name: Oracle Identity Cloud Service - Enterprise User
+  quota_service: identity
+  quota_names:
+  - external-user-domains-count
+  review_note: 'Filtrage: 1 candidats → 1 final. Quota: external-user-domains-count (score: 15). Desc OCI: "External User Domains Count". Score: 15, 1 candidat(s)'
+- part_number: B90556
+  display_name: Oracle Identity Cloud Service - Consumer User
+  quota_service: identity
+  quota_names:
+  - external-user-domains-count
+  review_note: 'Filtrage: 1 candidats → 1 final. Quota: external-user-domains-count (score: 15). Desc OCI: "External User Domains Count". Score: 15, 1 candidat(s)'
+- part_number: B90557
+  display_name: Oracle Identity Cloud Service - Enterprise User - BYOL
+  quota_service: identity
+  quota_names:
+  - external-user-domains-count
+  review_note: 'Filtrage: 1 candidats → 1 final. Quota: external-user-domains-count (score: 15). Desc OCI: "External User Domains Count". Score: 15, 1 candidat(s)'
+- part_number: B90558
+  display_name: Oracle Identity Cloud Service - Consumer User - BYOL
+  quota_service: identity
+  quota_names:
+  - external-user-domains-count
+  review_note: 'Filtrage: 1 candidats → 1 final. Quota: external-user-domains-count (score: 15). Desc OCI: "External User Domains Count". Score: 15, 1 candidat(s)'
+- part_number: B93494
+  display_name: Identity and Access Management - Oracle Apps Premium
+  quota_service: identity
+  quota_names:
+  - external-user-domains-count
+  review_note: 'Filtrage: 1 candidats → 1 final. Quota: external-user-domains-count (score: 5). Desc OCI: "External User Domains Count". Score: 5, matching faible mais IAM OK'
+- part_number: B93495
+  display_name: Identity and Access Management - Premium
+  quota_service: identity
+  quota_names:
+  - external-user-domains-count
+  review_note: 'Filtrage: 1 candidats → 1 final. Quota: external-user-domains-count (score: 5). Desc OCI: "External User Domains Count". Score: 5, matching faible mais IAM OK'
+- part_number: B93498
+  display_name: Identity and Access Management - Replication
+  quota_service: identity
+  quota_names:
+  - external-user-domains-count
+  review_note: 'Filtrage: 1 candidats → 1 final. Quota: external-user-domains-count (score: 5). Desc OCI: "External User Domains Count". Score: 5, matching faible mais IAM OK'
+- part_number: B111539
+  display_name: OCI - Vision - Stream Video Analysis
+  quota_service: ai-vision
+  quota_names:
+  - ai-video-maximum-in-progress-jobs-count
+  review_note: 'Filtrage: 3 candidats → 3 final. Quota: ai-video-maximum-in-progress-jobs-count (score: 10). Desc OCI: "Maximum number video jobs in progress state allowed in tenancy". Score: 10, 3 candidat(s).
+    Autres: ai-vision-model-count, ai-vision-project-count'
+- part_number: B93082
+  display_name: Database Management - External DB BYOL
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 75 candidats → élimination → 25 → 25 final. Quota: adw-ecpu-count (score: 5). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 5, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    adw-exacc-ocpu-count, adw-ocpu-count (+21)'
+- part_number: B93083
+  display_name: Database Management - External DB
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 75 candidats → élimination → 25 → 25 final. Quota: adw-ecpu-count (score: 5). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 5, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    adw-exacc-ocpu-count, adw-ocpu-count (+21)'
+- part_number: B93426
+  display_name: Database Management - Cloud Databases
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 63 candidats → élimination → 17 → 17 final. Quota: adw-ecpu-count (score: 5). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 5, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    adw-exacc-ocpu-count, adw-ocpu-count (+13)'
+- part_number: B96200
+  display_name: OCI Database Management for Oracle Cloud Databases
+  quota_service: database
+  quota_names:
+  - adw-ecpu-count
+  review_note: 'Filtrage: 9 candidats → élimination → 6 → 6 final. Quota: adw-ecpu-count (score: 20). Desc OCI: "Autonomous Data Warehouse ECPU Count". Score: 20, matching faible mais IAM OK. Autres: adw-exacc-ecpu-count,
+    ajd-ecpu-count, apex-ecpu-count (+2)'
+- part_number: B110314
+  display_name: Oracle Database Autonomous Recovery Service - Cloud Protect
+  quota_service: database
+  quota_names:
+  - adb-developer-count
+  review_note: 'Filtrage: 75 candidats → élimination → 27 → 27 final. Quota: adb-developer-count (score: 5). Desc OCI: "Developer Autonomous Database Instance Count". Score: 5, matching faible mais IAM
+    OK. Autres: adb-free-count, adw-ecpu-count, adw-exacc-ecpu-count (+23)'
+- part_number: B110315
+  display_name: Oracle Database Zero Data Loss Autonomous Recovery Service - Cloud Protect
+  quota_service: database
+  quota_names:
+  - adb-developer-count
+  review_note: 'Filtrage: 75 candidats → élimination → 27 → 27 final. Quota: adb-developer-count (score: 5). Desc OCI: "Developer Autonomous Database Instance Count". Score: 5, matching faible mais IAM
+    OK. Autres: adb-free-count, adw-ecpu-count, adw-exacc-ecpu-count (+23)'
+- part_number: B95240
+  display_name: Oracle Database Autonomous Recovery Service
+  quota_service: database
+  quota_names:
+  - adb-developer-count
+  review_note: 'Filtrage: 75 candidats → élimination → 27 → 27 final. Quota: adb-developer-count (score: 5). Desc OCI: "Developer Autonomous Database Instance Count". Score: 5, matching faible mais IAM
+    OK. Autres: adb-free-count, adw-ecpu-count, adw-exacc-ecpu-count (+23)'
+- part_number: B95241
+  display_name: Oracle Database Zero Data Loss Autonomous Recovery Service
+  quota_service: database
+  quota_names:
+  - adb-developer-count
+  review_note: 'Filtrage: 75 candidats → élimination → 27 → 27 final. Quota: adb-developer-count (score: 5). Desc OCI: "Developer Autonomous Database Instance Count". Score: 5, matching faible mais IAM
+    OK. Autres: adb-free-count, adw-ecpu-count, adw-exacc-ecpu-count (+23)'
+- part_number: B111352
+  display_name: Oracle Database Backup to Amazon S3
+  quota_service: database
+  quota_names:
+  - atp-dedicated-total-storage-gb
+  review_note: 'Filtrage: 2 candidats → 2 final. Quota: atp-dedicated-total-storage-gb (score: 15). Desc OCI: "Autonomous Transaction Processing (Dedicated) total storage (GB)". Score: 15, 2 candidat(s).
+    Autres: vm-block-storage-gb'
+- part_number: B95518
+  display_name: Secure Desktop
+  quota_service: compute
+  quota_names:
+  - bigdata-e6t-core-count
+  review_note: 'Filtrage: 191 candidats → élimination → 5 → 5 final. Quota: bigdata-e6t-core-count (score: 5). Desc OCI: "Cores for BM.BigData.E5T.32 Instances". Score: 5, matching faible mais IAM OK. Autres:
+    custom-image-count, high-io1-core-count, high-io1-core-count-reservable (+1)'
